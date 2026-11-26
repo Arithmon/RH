@@ -1,0 +1,211 @@
+[
+  {
+    "id": "N01",
+    "question": "`anyGeometry` is constant True; `GeoCl.base` accepts it.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "representation_fidelity"
+  },
+  {
+    "id": "N02",
+    "question": "`SExt.none` provides a trivial extra extension datum; distinguish from the geometry predicate.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "representation_fidelity"
+  },
+  {
+    "id": "N03",
+    "question": "The actual divisor witness uses degenerate objects, empty/trivial index types and a zero section map. Verify which instances/fields are on the live route.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "representation_fidelity"
+  },
+  {
+    "id": "N04",
+    "question": "`MjAre`, `LamAre`, `kapR` are satisfied by copied definitions.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "representation_fidelity"
+  },
+  {
+    "id": "N05",
+    "question": "Substantive row-side `InGeo` and divisor-side geometry are not identified on the relevant path.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "representation_fidelity"
+  },
+  {
+    "id": "N06",
+    "question": "Listed geometric extraction lemmas are unused on the terminal proof route.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "explanatory_relevance"
+  },
+  {
+    "id": "N07",
+    "question": "`setDiv` installs `hExpl6`; `h_eq` is reflexivity or transported from it.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "representation_fidelity"
+  },
+  {
+    "id": "N08",
+    "question": "The lower/upper comparisons operate on the installed height and separate numerical inputs.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "explanatory_relevance"
+  },
+  {
+    "id": "N09",
+    "question": "Removing/replacing the geometry leaves the relevant proof valid; removing/changing height breaks compilation. Split these into separate reproducible experiments.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "formal_validity"
+  },
+  {
+    "id": "N10",
+    "question": "The installed height entails a tautology rather than a proof of RH. Evaluate against actual quantified statements and proof-producing dependencies, not names.",
+    "paper_location": null,
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "formal_validity"
+  },
+  {
+    "id": "N11",
+    "question": "Appendix A reproduces the alleged failure mode. Check its complete theorem type and explicit `hRH` premise; distinguish illustrative model from reproduction of a closed RH proof.",
+    "paper_location": "Appendix A",
+    "scope": "original submission; terminal status requires a compiled route",
+    "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "names": [],
+    "locations": [],
+    "evidence": "E0",
+    "observations": [],
+    "alternatives": [],
+    "limitations": [
+      "Attribution follows the supplied contract pending edition verification."
+    ],
+    "verdict": "UNRESOLVED",
+    "reviewer": "Codex",
+    "artifact_ids": [],
+    "dimension": "formal_validity"
+  }
+]

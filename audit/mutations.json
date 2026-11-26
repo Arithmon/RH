@@ -1,0 +1,44 @@
+[
+  {
+    "id": "M01",
+    "experiment": "Replace the already-trivial geometry witness with another appropriate inhabitant, or factor out the `True` premise locally.",
+    "expectation": "Local dispensability if equivalent local target and assumptions verified; not global geometry irrelevance.",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "M02",
+    "experiment": "Separately alter the extension-data slot (`SExt.none`), if type-correct and meaningful.",
+    "expectation": "Distinguish data plumbing from geometry; not evidence of circularity.",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "M03",
+    "experiment": "Replace the predicate by `False` (negative control where well-typed).",
+    "expectation": "Impossible constructor/premise, expected failure; not evidence against original proof.",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "M04",
+    "experiment": "Remove or perturb the height assignment without repairing downstream definitions.",
+    "expectation": "Baseline dependency on the assignment, not logical circularity. Classify precise failure.",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "M05",
+    "experiment": "Factor the comparison over an abstract height and explicit inequalities; prove the correctly guarded algebraic combination.",
+    "expectation": "Valid local lemma, conditional unless premises separately discharged.",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "M06",
+    "experiment": "Attempt a checked adapter from original exact inputs to the abstract comparison, including required cases, metrics and uniformity; remove nominal geometry only if type-correct.",
+    "expectation": "Local interface simplification if theorem and assumptions preserved.",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "M07",
+    "experiment": "Perturb a genuine premise or bound in a synthetic or local reproducer with a known counterexample.",
+    "expectation": "Specific failure-mode sensitivity. Do not expect arbitrary stronger bounds to fail if mathematically true.",
+    "status": "NOT_RUN"
+  }
+]

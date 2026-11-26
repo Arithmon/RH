@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-11-26",
+  "requested": {
+    "original": "40e56bab026552e089d7afcfeff08d2defb9c005",
+    "mirror": "a6ac91a412dcbaab31801355ec5707024a71bf65",
+    "reconstruction": "aa9c86bf2a7d29b08575641fecea19a2a603e87c",
+    "nielsen_digest_as_supplied": "ddb41b45cc430cd7ee586935c555f6cba8de930c128d5db3716ffdb0de99ebaa"
+  },
+  "inputs": []
+}
