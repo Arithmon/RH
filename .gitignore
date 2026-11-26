@@ -1,0 +1,5 @@
+*.pdf
+*.olean
+*.ilean
+.lake/
+__pycache__/
