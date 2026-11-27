@@ -1,0 +1,64 @@
+{
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "os": "Linux",
+  "machine": "x86_64",
+  "python": "3.14.4",
+  "runs": [
+    {
+      "file": "controls/Calibration.lean",
+      "command": "lean -j1 controls/Calibration.lean",
+      "timeout_s": 45,
+      "exit": 0,
+      "wall_s": 1.108,
+      "peak_rss_KiB": 1561936,
+      "sha256": "329ac7c66fe13d4795341a3f76379310ba4ba079e431ec7c94d7b9402c5eb442",
+      "output": "Calibration.conditional (target : Prop) (hTarget : target) : True ∧ target\n'Calibration.lower' does not depend on any axioms\n'Calibration.copyBound' does not depend on any axioms\n'Calibration.mismatch' does not depend on any axioms\n'Calibration.twiceWrapped' depends on axioms: [planted]\n",
+      "output_sha256": "cc7c401f40ba36c727721a5fd1ecedb77f3bbc29b4fa58ff17f268ae0b533877"
+    },
+    {
+      "file": "controls/Closed.lean",
+      "command": "lean -j1 controls/Closed.lean",
+      "timeout_s": 45,
+      "exit": 1,
+      "wall_s": 0.235,
+      "peak_rss_KiB": 467656,
+      "sha256": "6d8032313dc35d562b037ca43f953f6424b88808002b5f2a8dd773d6f8e9ba00",
+      "output": "controls/Closed.lean:2:2: error: Tactic `assumption` failed\n\ntarget : Prop\n⊢ target\n",
+      "output_sha256": "6271f4b10100fbd6c181bdbf11922db90a7038d4a99c0d4df9ce486e71fe1a45"
+    },
+    {
+      "file": "controls/ChangedHeight.lean",
+      "command": "lean -j1 controls/ChangedHeight.lean",
+      "timeout_s": 45,
+      "exit": 1,
+      "wall_s": 0.251,
+      "peak_rss_KiB": 469328,
+      "sha256": "92c57bdbbbfc34bfdf95b63b7496a8fe6f34fa0a4df89c3f8c2d8f6b973becd2",
+      "output": "controls/ChangedHeight.lean:3:2: error: Tactic `rfl` failed: The left-hand side\n  changed n\nis not definitionally equal to the right-hand side\n  n + 1\n\nn : Nat\n⊢ changed n = n + 1\n",
+      "output_sha256": "789f4023488d01de6288d367be96d0e1e7d5f62370b157b4818ebc424eba4c01"
+    },
+    {
+      "file": "controls/BadBound.lean",
+      "command": "lean -j1 controls/BadBound.lean",
+      "timeout_s": 45,
+      "exit": 1,
+      "wall_s": 0.243,
+      "peak_rss_KiB": 468500,
+      "sha256": "9cc95f7fe02e08365eb328a61a7cefeb21f5f614dedae519c5f35a8750396fb7",
+      "output": "controls/BadBound.lean:1:22: error: Tactic `decide` proved that the proposition\n  1 ≤ 0\nis false\n",
+      "output_sha256": "e58fc1972f18c6b07e50ad3b29e8ca4aa2829d11ea4e3a3d34bce566f08c7e69"
+    },
+    {
+      "file": "controls/Guarded.lean",
+      "command": "lean -j1 controls/Guarded.lean",
+      "timeout_s": 45,
+      "exit": 0,
+      "wall_s": 0.286,
+      "peak_rss_KiB": 472880,
+      "sha256": "882174a6fdd8943fad8b65b55c13d6bbe9f0d889d1786b0ad61105e26adb7c2b",
+      "output": "'HeightComparison.eliminate' does not depend on any axioms\n'HeightComparison.shifted' depends on axioms: [propext, Quot.sound]\n'HeightComparison.guard_matters' does not depend on any axioms\n",
+      "output_sha256": "726c4f59f7279c147b0a4049d3e6d4b2a37f67c6516087b2e64890f50571108c"
+    }
+  ]
+}

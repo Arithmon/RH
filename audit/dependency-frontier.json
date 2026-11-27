@@ -1,0 +1,66 @@
+{
+  "id": "frontier",
+  "level": "E1",
+  "field_inventory": "results/source-navigation.json#/fields",
+  "field_type_access": "Use --show on the owner structure at the indicated lines. For context use the complete blob link.",
+  "prioritized": [
+    {
+      "id": "F01",
+      "status": "UNRESOLVED",
+      "residual": "Lower, nonzero branch. For every infinite place v the squared final column operator norm in the registered frames is at most exp hn.hPn. RowsU also requires the kernel-factor log-square bounds.",
+      "next_step": "Identify the dependent row selected by h.rRows with the definite-side producer and its frame, vector, word and numerical witness. The candidate point-evaluation factor is supplied by classSum_le_normAt_sq, lines 79–83, via hfin.le. Check level restriction and the frame identity from the actual chosen row; then trace the separate period and kernel-factor bounds.",
+      "names": [
+        "Formalism.L2.RowDataTransport.RowsU",
+        "GlobalTheory.ColRowsTopS.rowsBody_colFace",
+        "GlobalTheory.ColEvNorm.ipAt_le_of_ties",
+        "GlobalTheory.T.classSum_le_frameNorm_sq_good_part",
+        "GlobalTheory.ClassSumLevel.classSum_le_normAt_sq"
+      ]
+    },
+    {
+      "id": "F02",
+      "status": "UNRESOLVED",
+      "residual": "Upper. R.errB dominates El3 + LG + sum of E1+E2 + E3. The separate inequality controls muCC through boundsMu and passage.",
+      "next_step": "arithClause_rec supplies arithmetic witnesses, arithAt_rec invokes arithmetic_fixed_scale, ofRows projects l3 and q witnesses. Trace those exact instantiations and the base covolume bound before assigning autonomous numerical justification.",
+      "names": [
+        "Formalism.L2.DIV.Arith4S.arithAt_rec",
+        "Formalism.L2.DIV.divClausesR_of",
+        "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R"
+      ]
+    },
+    {
+      "id": "F03",
+      "status": "UNRESOLVED",
+      "residual": "Branch occupancy. Exhibit a selected family word whose Bk evaluation is nonzero, or characterize the zero-image branch at the terminal selection.",
+      "next_step": "The local consumer proves nonzero only under the nonbottom image hypothesis. Quantification over all words does not witness an occupied branch.",
+      "names": [
+        "GlobalTheory.Mem.R3.Rw.bkOf",
+        "GlobalTheory.Mem.R3.Rw.bkOf_spec",
+        "Formalism.BasicNotions.D7.BuRational",
+        "Formalism.HN.theoremFSharp_of"
+      ]
+    },
+    {
+      "id": "F04",
+      "status": "UNRESOLVED",
+      "residual": "Reconstruction bridge. Determine whether the scalar in the accounting overview equals the period-map height under its actual geometric assumptions.",
+      "next_step": "Compare the norms, embedding averages and positivity guard in section 15. A one-sided majorant does not imply equality.",
+      "names": [
+        "Formalism.BasicNotions.DV.hExpl6",
+        "Formalism.L2.DIV.WordFacts",
+        "Formalism.HN.htMap"
+      ]
+    },
+    {
+      "id": "F05",
+      "status": "UNRESOLVED",
+      "residual": "Pinned proof-term reachability, local binders and type edges through chosen records.",
+      "next_step": "No compatible RH .olean or trusted term extract available. Obtain a bounded export keyed to this pin, toolchain and lock.",
+      "names": [
+        "riemannHypothesis",
+        "Formalism.L2.DIV.linkDIVt_of_rowsF",
+        "Formalism.L2.DIV.DivisionPackageFace.wordFacts"
+      ]
+    }
+  ]
+}

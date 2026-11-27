@@ -52,4 +52,21 @@ run_cmd do
   let some decl := env.find? ``position | throwError "missing dependent result"
   unless decl.type.getUsedConstants.contains ``Sample.n do throwError "missing dependent index"
 
+structure IndexedByProof (P : Prop) where
+  witness : P
+  fiber : P → Type
+  point : fiber witness
+
+def atWitness {P : Prop} (s : IndexedByProof P) : s.fiber s.witness := s.point
+
+open Lean Elab Command in
+run_cmd do
+  let env ← getEnv
+  let some decl := env.find? ``atWitness | throwError "missing proof-indexed result"
+  unless decl.type.getUsedConstants.contains ``IndexedByProof.witness do
+    throwError "proof field is missing from dependent type"
+  let some term := (env.find? ``essential).bind (·.value? true) | throwError "missing binder control"
+  let .lam _ _ (.lam _ _ (.lam _ _ body _) _) _ := term | throwError "unexpected binders"
+  unless body.consumeMData == .bvar 1 do throwError "expected hp under the unused flag binder"
+
 end Calibration

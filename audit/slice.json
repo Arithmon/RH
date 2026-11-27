@@ -1,0 +1,1099 @@
+[
+  {
+    "name": "GlobalTheory.Mem.R3.Rw.bkOf",
+    "spelling": "bkOf",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsDivStageOfPk.lean",
+    "lines": [
+      33,
+      38
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Mem.R3.Rw.bkOf_spec",
+    "spelling": "bkOf_spec",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsDivStageOfPk.lean",
+    "lines": [
+      40,
+      48
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.DivisionPackageFace.ofOpen",
+    "spelling": "DivisionPackageFace.ofOpen",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridgeMkF.lean",
+    "lines": [
+      15,
+      65
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.hTie_of": "hTie_of"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.Arith4S.arithClause_rec",
+    "spelling": "arithClause_rec",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/ArithClauseRec.lean",
+    "lines": [
+      22,
+      62
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.Arith4S.arithAt_rec": "arithAt_rec"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.Arith4S.c0F",
+    "spelling": "c0F",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/ArithClauseRec.lean",
+    "lines": [
+      11,
+      11
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.Arith4S.arithAt_rec",
+    "spelling": "arithAt_rec",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/EigenvalueSumLeClosedOf.lean",
+    "lines": [
+      1994,
+      2033
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.ColRows.rowsBody_of_kerTies",
+    "spelling": "rowsBody_of_kerTies",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemberRowsOfKernelDatumSizes.lean",
+    "lines": [
+      10,
+      38
+    ],
+    "mentions": {
+      "GlobalTheory.T.columnsMemberRows_of_logLevel_le": "columnsMemberRows_of_logLevel_le"
+    }
+  },
+  {
+    "name": "GlobalTheory.T.frames_tilde_gamma_values_alt",
+    "spelling": "_root_.GlobalTheory.T.frames_tilde_gamma_values_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvIpAtLeNormAtSqStatement.lean",
+    "lines": [
+      13,
+      14
+    ],
+    "mentions": {
+      "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq_alt": "ev_ipAt_le_normAt_sq_alt"
+    }
+  },
+  {
+    "name": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq_alt",
+    "spelling": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvIpAtLeNormAtSq.lean",
+    "lines": [
+      16,
+      40
+    ],
+    "mentions": {
+      "GlobalTheory.ColEvNorm.ipAt_le_of_ties": "ipAt_le_of_ties"
+    }
+  },
+  {
+    "name": "GlobalTheory.ColEvNorm.ipAt_le_of_ties",
+    "spelling": "ipAt_le_of_ties",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FramesTildeGammaValues.lean",
+    "lines": [
+      38,
+      97
+    ],
+    "mentions": {
+      "GlobalTheory.T.classSum_le_frameNorm_sq_good_part": "classSum_le_frameNorm_sq_good_part"
+    }
+  },
+  {
+    "name": "GlobalTheory.T.classSum_le_frameNorm_sq_good_part",
+    "spelling": "_root_.GlobalTheory.T.classSum_le_frameNorm_sq_good_part",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ClassSumLeFrameNormSqGoodPartStatement.lean",
+    "lines": [
+      8,
+      9
+    ],
+    "mentions": {
+      "GlobalTheory.ClassSumLevel.classSum_le_normAt_sq": "classSum_le_normAt_sq"
+    }
+  },
+  {
+    "name": "GlobalTheory.ClassSumLevel.classSum_le_normAt_sq",
+    "spelling": "GlobalTheory.ClassSumLevel.classSum_le_normAt_sq",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ClassSumLeFrameNormSqGoodPart.lean",
+    "lines": [
+      30,
+      83
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.MainNotions.LinkDIV_at",
+    "spelling": "LinkDIV_at",
+    "file": "src/Formalism/SharpRestriction/GlobalTheoremInputs.lean",
+    "lines": [
+      77,
+      89
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.MainNotions.LinkDIV",
+    "spelling": "LinkDIV",
+    "file": "src/Formalism/SharpRestriction/GlobalTheoremInputs.lean",
+    "lines": [
+      91,
+      92
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.MainNotions.LinkDIVt",
+    "spelling": "LinkDIVt",
+    "file": "src/Formalism/SharpRestriction/GlobalTheoremInputs.lean",
+    "lines": [
+      94,
+      95
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.MainNotions.ChainTied",
+    "spelling": "ChainTied",
+    "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean",
+    "lines": [
+      97,
+      114
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "riemannHypothesis",
+    "spelling": "riemannHypothesis",
+    "file": "src/Main.lean",
+    "lines": [
+      4,
+      4
+    ],
+    "mentions": {
+      "rhOfAll": "rhOfAll"
+    }
+  },
+  {
+    "name": "rhOfAll",
+    "spelling": "rhOfAll",
+    "file": "src/Supplements/Kernels/MainTheorems.lean",
+    "lines": [
+      9,
+      9
+    ],
+    "mentions": {
+      "allChi": "allChi"
+    }
+  },
+  {
+    "name": "allChi",
+    "spelling": "allChi",
+    "file": "src/Supplements/Kernels/MainTheorems.lean",
+    "lines": [
+      7,
+      7
+    ],
+    "mentions": {
+      "UpperTheory.FinalTheorems.everyCharacter": "everyCharacter"
+    }
+  },
+  {
+    "name": "UpperTheory.FinalTheorems.everyCharacter",
+    "spelling": "UpperTheory.FinalTheorems.everyCharacter",
+    "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+    "lines": [
+      10,
+      11
+    ],
+    "mentions": {
+      "UpperTheory.FinalTheorems.everyCharacter_of_row": "everyCharacter_of_row"
+    }
+  },
+  {
+    "name": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+    "spelling": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+    "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+    "lines": [
+      7,
+      8
+    ],
+    "mentions": {
+      "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin": "every_character_of_literature_of_vWin"
+    }
+  },
+  {
+    "name": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+    "spelling": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+    "lines": [
+      810,
+      813
+    ],
+    "mentions": {
+      "UpperTheory.Lit.every_character_of_theta_integrals_local_matching": "every_character_of_theta_integrals_local_matching"
+    }
+  },
+  {
+    "name": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+    "spelling": "every_character_of_theta_integrals_local_matching",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+    "lines": [
+      69,
+      73
+    ],
+    "mentions": {
+      "UpperTheory.Top.every_character_of_green_v_win": "every_character_of_green_v_win",
+      "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound": "nonempty_hyps_definite_side_of_closed_bound"
+    }
+  },
+  {
+    "name": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+    "spelling": "nonempty_hyps_definite_side_of_closed_bound",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+    "lines": [
+      44,
+      68
+    ],
+    "mentions": {
+      "GlobalTheory.Mem.Top.Bl.SExt.none": "SExt.none",
+      "GlobalTheory.Mem.Top.Bl.anyGeometry": "anyGeometry"
+    }
+  },
+  {
+    "name": "UpperTheory.Top.every_character_of_green_v_win",
+    "spelling": "UpperTheory.Top.every_character_of_green_v_win",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean",
+    "lines": [
+      16,
+      18
+    ],
+    "mentions": {
+      "UpperTheory.Top.zero_free_all_of_green_v_win": "zero_free_all_of_green_v_win"
+    }
+  },
+  {
+    "name": "UpperTheory.Top.zero_free_all_of_green_v_win",
+    "spelling": "UpperTheory.Top.zero_free_all_of_green_v_win",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean",
+    "lines": [
+      12,
+      15
+    ],
+    "mentions": {
+      "UpperTheory.Top.zeroFreeAll_of_topG": "zeroFreeAll_of_topG",
+      "GlobalTheory.Fc.forall_goal_of_shape_of_hyps": "forall_goal_of_shape_of_hyps",
+      "UpperTheory.Top.shape_closed_link_n_of_green": "shape_closed_link_n_of_green"
+    }
+  },
+  {
+    "name": "UpperTheory.Top.zeroFreeAll_of_topG",
+    "spelling": "zeroFreeAll_of_topG",
+    "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+    "lines": [
+      26,
+      34
+    ],
+    "mentions": {
+      "Formalism.MainNotions.ChainTied": "ChainTied"
+    }
+  },
+  {
+    "name": "UpperTheory.Top.TopG",
+    "spelling": "TopG",
+    "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+    "lines": [
+      12,
+      14
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Fc.forall_goal_of_shape_of_hyps",
+    "spelling": "GlobalTheory.Fc.forall_goal_of_shape_of_hyps",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ShapeOf.lean",
+    "lines": [
+      31,
+      32
+    ],
+    "mentions": {
+      "GlobalTheory.Fc.goal_of_shape_of_hyps": "goal_of_shape_of_hyps"
+    }
+  },
+  {
+    "name": "GlobalTheory.Fc.goal_of_shape_of_hyps",
+    "spelling": "GlobalTheory.Fc.goal_of_shape_of_hyps",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ShapeOf.lean",
+    "lines": [
+      24,
+      30
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "UpperTheory.Top.shape_closed_link_n_of_green",
+    "spelling": "UpperTheory.Top.shape_closed_link_n_of_green",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean",
+    "lines": [
+      33,
+      55
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.closed_linkDIVt_of_closed_bridge_kernel": "closed_linkDIVt_of_closed_bridge_kernel",
+      "GlobalTheory.Top.wire_sel_alt": "wire_sel_alt",
+      "UpperTheory.Top.topDesWin": "topDesWin"
+    }
+  },
+  {
+    "name": "UpperTheory.Top.topDesWin",
+    "spelling": "topDesWin",
+    "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean",
+    "lines": [
+      11,
+      31
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Top.wire_sel_alt",
+    "spelling": "GlobalTheory.Top.wire_sel_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/WireSel.lean",
+    "lines": [
+      20,
+      50
+    ],
+    "mentions": {
+      "Formalism.L2.Top4Wire2.wire4F_alt": "wire4F_alt"
+    }
+  },
+  {
+    "name": "Formalism.L2.Top4Wire2.wire4F_alt",
+    "spelling": "wire4F_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Wire4F.lean",
+    "lines": [
+      26,
+      97
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.Arith4S.arithClause_rec": "arithClause_rec",
+      "Formalism.L2.RowDataTransport.ptK_of_real_alt": "ptK_of_real_alt",
+      "Formalism.L2.RowDataTransport.inpAt_of_alt": "inpAt_of_alt"
+    }
+  },
+  {
+    "name": "Formalism.L2.RowDataTransport.ptK_of_real_alt",
+    "spelling": "ptK_of_real_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PtKOfReal.lean",
+    "lines": [
+      46,
+      73
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.pkg_of_rowsK_alt": "pkg_of_rowsK_alt"
+    }
+  },
+  {
+    "name": "Formalism.L2.RowDataTransport.InpAtAlt",
+    "spelling": "InpAtAlt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PtKOfReal.lean",
+    "lines": [
+      26,
+      45
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.RowDataTransport.inpAt_of_alt",
+    "spelling": "inpAt_of_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/InpAtOf.lean",
+    "lines": [
+      17,
+      56
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.DivisionInputsWithoutNorm.ofRows": "DivisionInputsWithoutNorm.ofRows",
+      "Formalism.L2.DIV.DivisionInputsWithoutNorm.toDef": "toDef",
+      "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R": "toDivInputs0R"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.closed_linkDIVt_of_closed_bridge_kernel",
+    "spelling": "closed_linkDIVt_of_closed_bridge_kernel",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean",
+    "lines": [
+      197,
+      205
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.linkDIVt_of_bridge_kernel": "linkDIVt_of_bridge_kernel"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.linkDIVt_of_bridge_kernel",
+    "spelling": "linkDIVt_of_bridge_kernel",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean",
+    "lines": [
+      193,
+      196
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.linkDIVt_of_rowsT": "linkDIVt_of_rowsT"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.pkg_of_rowsK_alt",
+    "spelling": "pkg_of_rowsK_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean",
+    "lines": [
+      113,
+      161
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.DivisionPackageColumns.ofTied": "DivisionPackageColumns.ofTied"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.linkDIVt_of_rowsT",
+    "spelling": "linkDIVt_of_rowsT",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridgeTied.lean",
+    "lines": [
+      200,
+      203
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.linkDIVt_of_rowsF": "linkDIVt_of_rowsF"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.DivisionPackageColumns.ofTied",
+    "spelling": "DivisionPackageColumns.ofTied",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridgeSel.lean",
+    "lines": [
+      63,
+      89
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.DivisionPackageFace.ofOpen": "DivisionPackageFace.ofOpen"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.linkDIVt_of_rowsF",
+    "spelling": "linkDIVt_of_rowsF",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      656,
+      695
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.linkDIV_at_words": "linkDIV_at_words",
+      "Formalism.L2.DIV.DivisionPackageFace.wordFacts": "wordFacts"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.DivisionPackageFace.wordFacts",
+    "spelling": "DivisionPackageFace.wordFacts",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      633,
+      641
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.wordFacts_of_face": "wordFacts_of_face",
+      "Formalism.L2.DIV.linkDIV_L2R_face": "linkDIV_L2R_face"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.WordFacts.mono",
+    "spelling": "WordFacts.mono",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      477,
+      504
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.linkDIV_at_words",
+    "spelling": "linkDIV_at_words",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      327,
+      339
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.slope_bound_of_word_facts",
+    "spelling": "slope_bound_of_word_facts",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      320,
+      325
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.WordFacts",
+    "spelling": "WordFacts",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      128,
+      133
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.wordFacts_of",
+    "spelling": "wordFacts_of",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      135,
+      153
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.wordFacts_of_face",
+    "spelling": "wordFacts_of_face",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      204,
+      225
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.wordFacts_of_clauses": "wordFacts_of_clauses"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.wordFacts_of_clauses",
+    "spelling": "wordFacts_of_clauses",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      179,
+      202
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.wordFacts_of": "wordFacts_of",
+      "Formalism.L2.DIV.htMap_le_of_bound": "htMap_le_of_bound"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.htMap_le_of_bound",
+    "spelling": "htMap_le_of_bound",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      161,
+      171
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.hTie_of",
+    "spelling": "hTie_of",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+    "lines": [
+      341,
+      345
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.linkDIV_L2R_face",
+    "spelling": "linkDIV_L2R_face",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/LinkDIVL2R3Col.lean",
+    "lines": [
+      19,
+      24
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.divClausesR_of": "divClausesR_of"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.DivInputs0R",
+    "spelling": "DivInputs0R",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+    "lines": [
+      26,
+      103
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.DivInputsR",
+    "spelling": "DivInputsR",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+    "lines": [
+      105,
+      109
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.DivClausesR",
+    "spelling": "DivClausesR",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+    "lines": [
+      111,
+      121
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.divClausesR_of",
+    "spelling": "divClausesR_of",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+    "lines": [
+      184,
+      247
+    ],
+    "mentions": {
+      "Formalism.L2.DIV.height_chain_atR": "height_chain_atR"
+    }
+  },
+  {
+    "name": "Formalism.L2.DIV.height_chain_atR",
+    "spelling": "height_chain_atR",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+    "lines": [
+      123,
+      182
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.DivisionInputsWithoutNorm.ofRows",
+    "spelling": "DivisionInputsWithoutNorm.ofRows",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEightAlt.lean",
+    "lines": [
+      37,
+      78
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+    "spelling": "DivInputsDef3.toDivInputs0R",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/TwistedPlaceEtaSumLeExtended.lean",
+    "lines": [
+      247,
+      286
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.DIV.DivisionInputsWithoutNorm.toDef",
+    "spelling": "DivisionInputsWithoutNorm.toDef",
+    "file": "src/Formalism/LocalToGlobal/Divisibility/TwistedPlaceEtaSumLeExtended.lean",
+    "lines": [
+      299,
+      302
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.BasicNotions.DV.hExpl6",
+    "spelling": "hExpl6",
+    "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+    "lines": [
+      25,
+      27
+    ],
+    "mentions": {
+      "Formalism.BasicNotions.DV.kernelPlaceMeanBound": "kernelPlaceMeanBound",
+      "Formalism.BasicNotions.DV.L6lo": "L6lo"
+    }
+  },
+  {
+    "name": "Formalism.BasicNotions.DV.Lprime",
+    "spelling": "Lprime",
+    "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+    "lines": [
+      13,
+      14
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.BasicNotions.DV.L6lo",
+    "spelling": "L6lo",
+    "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+    "lines": [
+      16,
+      18
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.BasicNotions.DV.kernelPlaceMeanBound",
+    "spelling": "kernelPlaceMeanBound",
+    "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+    "lines": [
+      20,
+      23
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.BasicNotions.DV.SZbP",
+    "spelling": "SZbP",
+    "file": "src/Formalism/LocalRingCardinality/DataDIVDefs.lean",
+    "lines": [
+      83,
+      87
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.BasicNotions.DV.kerPlace",
+    "spelling": "kerPlace",
+    "file": "src/Formalism/LocalRingCardinality/DataDIVDefs.lean",
+    "lines": [
+      74,
+      76
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.BasicNotions.DV.meanE",
+    "spelling": "meanE",
+    "file": "src/Formalism/LocalRingCardinality/DataDIVDefs.lean",
+    "lines": [
+      56,
+      57
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.EX.OB.setDiv",
+    "spelling": "setDiv",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+    "lines": [
+      25,
+      31
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.EX.OB.divTr",
+    "spelling": "divTr",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+    "lines": [
+      218,
+      218
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.EX.OB.LedPart.ht",
+    "spelling": "ht",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+    "lines": [
+      379,
+      379
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.EX.OB.LedPart.pt",
+    "spelling": "pt",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+    "lines": [
+      381,
+      401
+    ],
+    "mentions": {
+      "GlobalTheory.EX.OB.setDiv": "setDiv",
+      "GlobalTheory.EX.OB.divTr": "divTr"
+    }
+  },
+  {
+    "name": "GlobalTheory.EX.OB.nPrime",
+    "spelling": "nPrime",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+    "lines": [
+      372,
+      373
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.Bl.anyGeometry",
+    "spelling": "anyGeometry",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean",
+    "lines": [
+      19,
+      19
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.Bl.LamAre",
+    "spelling": "LamAre",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean",
+    "lines": [
+      33,
+      38
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.Bl.GeoCl",
+    "spelling": "GeoCl",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+    "lines": [
+      21,
+      24
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.Bl.geoCl",
+    "spelling": "geoCl",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+    "lines": [
+      26,
+      26
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.Bl.SExt.none",
+    "spelling": "SExt.none",
+    "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ThetaChr.lean",
+    "lines": [
+      22,
+      22
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.DivRec.x0",
+    "spelling": "x0",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+    "lines": [
+      57,
+      121
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.DivRec.geoOver_stages",
+    "spelling": "geoOver_stages",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+    "lines": [
+      155,
+      166
+    ],
+    "mentions": {
+      "Formalism.L2.Geo.divXFl": "divXFl"
+    }
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.DivRec.exists_divT",
+    "spelling": "exists_divT",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+    "lines": [
+      178,
+      192
+    ],
+    "mentions": {
+      "GlobalTheory.Mem.Top.DivRec.geoOver_stages": "geoOver_stages",
+      "GlobalTheory.Mem.Top.DivRec.lamAre_of_eq": "lamAre_of_eq"
+    }
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.DivRec.divEx_prov",
+    "spelling": "divEx_prov",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+    "lines": [
+      204,
+      209
+    ],
+    "mentions": {
+      "GlobalTheory.Mem.Top.DivRec.exists_divT": "exists_divT"
+    }
+  },
+  {
+    "name": "GlobalTheory.Mem.Top.DivRec.lamAre_of_eq",
+    "spelling": "lamAre_of_eq",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+    "lines": [
+      51,
+      55
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.Geo.geoDegenerate",
+    "spelling": "geoDegenerate",
+    "file": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+    "lines": [
+      241,
+      306
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.Geo.divXFl",
+    "spelling": "divXFl",
+    "file": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+    "lines": [
+      829,
+      861
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.BasicNotions.D7.BuRational",
+    "spelling": "BuRational",
+    "file": "src/Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean",
+    "lines": [
+      364,
+      365
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.HN.htMap",
+    "spelling": "htMap",
+    "file": "src/Formalism/HarderNarasimhan/StatementPl.lean",
+    "lines": [
+      60,
+      62
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "UpperTheory.Lit.everyE₂",
+    "spelling": "everyE₂",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/EveryCharacterE.lean",
+    "lines": [
+      67,
+      71
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "UpperTheory.Top.plugAll",
+    "spelling": "UpperTheory.Top.plugAll",
+    "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/EveryCharacter.lean",
+    "lines": [
+      16,
+      18
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "UpperTheory.Top.shapeWin",
+    "spelling": "UpperTheory.Top.shapeWin",
+    "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/ShapeWin.lean",
+    "lines": [
+      27,
+      49
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "GlobalTheory.Fc.RL.DefSide.definiteSideCondition_of_nprimeDef_of_nuFull",
+    "spelling": "definiteSideCondition_of_nprimeDef_of_nuFull",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PointEvaluationSide.lean",
+    "lines": [
+      49,
+      64
+    ],
+    "mentions": {
+      "GlobalTheory.T.kernel_columns_from_ties_alt": "kernel_columns_from_ties_alt"
+    }
+  },
+  {
+    "name": "GlobalTheory.T.kernel_columns_from_ties_alt",
+    "spelling": "_root_.GlobalTheory.T.kernel_columns_from_ties_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RowsUOfColPinsStatement.lean",
+    "lines": [
+      13,
+      14
+    ],
+    "mentions": {
+      "GlobalTheory.ColRows.rowsU_of_colPins_alt": "rowsU_of_colPins_alt"
+    }
+  },
+  {
+    "name": "GlobalTheory.ColRows.rowsU_of_colPins_alt",
+    "spelling": "rowsU_of_colPins_alt",
+    "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RowsUOfColPins.lean",
+    "lines": [
+      17,
+      84
+    ],
+    "mentions": {
+      "GlobalTheory.T.frames_tilde_gamma_values_alt": "frames_tilde_gamma_values_alt",
+      "GlobalTheory.T.memberRows_of_kernelDatum_sizes": "memberRows_of_kernelDatum_sizes"
+    }
+  },
+  {
+    "name": "GlobalTheory.T.memberRows_of_kernelDatum_sizes",
+    "spelling": "_root_.GlobalTheory.T.memberRows_of_kernelDatum_sizes",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemberRowsOfKernelDatumSizesStatement.lean",
+    "lines": [
+      8,
+      9
+    ],
+    "mentions": {
+      "GlobalTheory.ColRows.rowsBody_of_kerTies": "rowsBody_of_kerTies"
+    }
+  },
+  {
+    "name": "GlobalTheory.T.columnsMemberRows_of_logLevel_le",
+    "spelling": "_root_.GlobalTheory.T.columnsMemberRows_of_logLevel_le",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ColumnsMemberRowsOfLogLevelLeStatement.lean",
+    "lines": [
+      11,
+      12
+    ],
+    "mentions": {
+      "GlobalTheory.ColRowsTopS.rowsBody_colFace": "rowsBody_colFace"
+    }
+  },
+  {
+    "name": "GlobalTheory.ColRowsTopS.rowsBody_colFace",
+    "spelling": "rowsBody_colFace",
+    "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ColumnsMemberRowsOfLogLevelLe.lean",
+    "lines": [
+      25,
+      57
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.L2.RowDataTransport.RowsU",
+    "spelling": "RowsU",
+    "file": "src/Formalism/LocalToGlobal/PtKOfReal.lean",
+    "lines": [
+      141,
+      159
+    ],
+    "mentions": {}
+  },
+  {
+    "name": "Formalism.HN.theoremFSharp_of",
+    "spelling": "theoremFSharp_of",
+    "file": "src/Formalism/HarderNarasimhan/HarderNarasimhanProofs/TheoremFSharp.lean",
+    "lines": [
+      168,
+      386
+    ],
+    "mentions": {}
+  }
+]

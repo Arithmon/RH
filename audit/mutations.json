@@ -3,42 +3,64 @@
     "id": "M01",
     "experiment": "Replace the already-trivial geometry witness with another appropriate inhabitant, or factor out the `True` premise locally.",
     "expectation": "Local dispensability if equivalent local target and assumptions verified; not global geometry irrelevance.",
-    "status": "NOT_RUN"
+    "status": "NOT_RUN",
+    "scope": "original RH",
+    "reason": "Pinned RH proof environment unavailable."
   },
   {
     "id": "M02",
     "experiment": "Separately alter the extension-data slot (`SExt.none`), if type-correct and meaningful.",
     "expectation": "Distinguish data plumbing from geometry; not evidence of circularity.",
-    "status": "NOT_RUN"
+    "status": "NOT_RUN",
+    "scope": "original RH",
+    "reason": "Pinned RH proof environment unavailable."
   },
   {
     "id": "M03",
     "experiment": "Replace the predicate by `False` (negative control where well-typed).",
     "expectation": "Impossible constructor/premise, expected failure; not evidence against original proof.",
-    "status": "NOT_RUN"
+    "status": "NOT_RUN",
+    "scope": "original RH",
+    "reason": "Pinned RH proof environment unavailable."
   },
   {
     "id": "M04",
     "experiment": "Remove or perturb the height assignment without repairing downstream definitions.",
     "expectation": "Baseline dependency on the assignment, not logical circularity. Classify precise failure.",
-    "status": "NOT_RUN"
+    "status": "NOT_RUN",
+    "scope": "original RH",
+    "reason": "Pinned RH proof environment unavailable."
   },
   {
     "id": "M05",
     "experiment": "Factor the comparison over an abstract height and explicit inequalities; prove the correctly guarded algebraic combination.",
     "expectation": "Valid local lemma, conditional unless premises separately discharged.",
-    "status": "NOT_RUN"
+    "status": "LOCAL",
+    "scope": "original local control",
+    "reason": "Conditional order lemma with an explicit guard, an integer specialization and a guard counterexample.",
+    "baseline": "e270d32",
+    "edit": "Added controls/Guarded.lean in a detached experiment worktree.",
+    "sha256": "882174a6fdd8943fad8b65b55c13d6bbe9f0d889d1786b0ad61105e26adb7c2b",
+    "evidence": "E3",
+    "receipt": "results/lean.json"
   },
   {
     "id": "M06",
     "experiment": "Attempt a checked adapter from original exact inputs to the abstract comparison, including required cases, metrics and uniformity; remove nominal geometry only if type-correct.",
     "expectation": "Local interface simplification if theorem and assumptions preserved.",
-    "status": "NOT_RUN"
+    "status": "NOT_RUN",
+    "scope": "original RH",
+    "reason": "Pinned RH proof environment unavailable."
   },
   {
     "id": "M07",
     "experiment": "Perturb a genuine premise or bound in a synthetic or local reproducer with a known counterexample.",
     "expectation": "Specific failure-mode sensitivity. Do not expect arbitrary stronger bounds to fail if mathematically true.",
-    "status": "NOT_RUN"
+    "status": "LOCAL",
+    "scope": "original local control",
+    "reason": "Executed as a synthetic compiler-negative in calibration.",
+    "sha256": "9cc95f7fe02e08365eb328a61a7cefeb21f5f614dedae519c5f35a8750396fb7",
+    "evidence": "E3",
+    "receipt": "results/lean.json"
   }
 ]

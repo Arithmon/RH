@@ -2,210 +2,697 @@
   {
     "id": "N01",
     "question": "`anyGeometry` is constant True; `GeoCl.base` accepts it.",
-    "paper_location": null,
+    "paper_location": "N18 §2 p3",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
-    "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+    "names": [
+      "GlobalTheory.Mem.Top.Bl.anyGeometry",
+      "GlobalTheory.Mem.Top.Bl.GeoCl",
+      "GlobalTheory.Mem.Top.Bl.geoCl"
     ],
-    "verdict": "UNRESOLVED",
+    "locations": [
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean",
+        "lines": [
+          19,
+          19
+        ],
+        "blob": "c5fd1ea624b8f2b29dc0f84e3261431f0e679c5c",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean#L19-L19",
+        "span_sha256": "0c0519e56e16b71c708b64baf8e1960108982ea9470ed20936c87eae71befd47"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+        "lines": [
+          21,
+          24
+        ],
+        "blob": "7cfb8527d7a0d9460a1bb6f879bdc9eb0d24deb4",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean#L21-L24",
+        "span_sha256": "df21afdf23efc2c15c999cbab72b1b6d9f043bb4d3475d9254485221529f3aab"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+        "lines": [
+          26,
+          26
+        ],
+        "blob": "7cfb8527d7a0d9460a1bb6f879bdc9eb0d24deb4",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean#L26-L26",
+        "span_sha256": "93d25eaaf748d2edf6bad549847602cf239834c0192aa860c5e2d1537e9e3005"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "The constant predicate and the base constructor admit every well-typed triple."
+    ],
+    "alternatives": [
+      "GeoCl also admits transported certificates."
+    ],
+    "limitations": [
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
+    ],
+    "verdict": "SUPPORTED",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "representation_fidelity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation"
+    ],
+    "dimension": "representation_fidelity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N02",
     "question": "`SExt.none` provides a trivial extra extension datum; distinguish from the geometry predicate.",
-    "paper_location": null,
+    "paper_location": "N18 §2 p3",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
-    "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+    "names": [
+      "GlobalTheory.Mem.Top.Bl.SExt.none",
+      "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound"
     ],
-    "verdict": "UNRESOLVED",
+    "locations": [
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ThetaChr.lean",
+        "lines": [
+          22,
+          22
+        ],
+        "blob": "1ee88f700e811dc8629270caaf6a098965498f22",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ThetaChr.lean#L22-L22",
+        "span_sha256": "759ef7bb9e41ae93e47f10175f3b34b45b573dc9f4ae9ecfc7fa55482329f6a6"
+      },
+      {
+        "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+        "lines": [
+          44,
+          68
+        ],
+        "blob": "42abe20ee235820aaa924dbabce5e1d2c2540380",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L44-L68",
+        "span_sha256": "4d2c7987e68a6b349ccf2cfe34254885a27616c2158682d062e8cc3e0f53fbb5"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "The additional datum has type PUnit at every argument. The builder passes the closure predicate separately."
+    ],
+    "alternatives": [
+      "Other bundle slots carry proofs and data."
+    ],
+    "limitations": [
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
+    ],
+    "verdict": "SUPPORTED",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "representation_fidelity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation"
+    ],
+    "dimension": "representation_fidelity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N03",
     "question": "The actual divisor witness uses degenerate objects, empty/trivial index types and a zero section map. Verify which instances/fields are on the live route.",
-    "paper_location": null,
+    "paper_location": "N18 §3 p4",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
-    "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+    "names": [
+      "GlobalTheory.Mem.Top.DivRec.x0",
+      "GlobalTheory.Mem.Top.DivRec.geoOver_stages",
+      "Formalism.L2.Geo.geoDegenerate",
+      "Formalism.L2.Geo.divXFl",
+      "GlobalTheory.Mem.Top.DivRec.exists_divT"
     ],
-    "verdict": "UNRESOLVED",
+    "locations": [
+      {
+        "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+        "lines": [
+          57,
+          121
+        ],
+        "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L57-L121",
+        "span_sha256": "5c56501681147a1f8cc86c995255884da892ee31b765d2b39e4ffabe04850d64"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+        "lines": [
+          155,
+          166
+        ],
+        "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L155-L166",
+        "span_sha256": "bdd29ef4b7f4bae57639c1ac8b41e28e183ed5b49dbea9943cdee0bf9e10f216"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+        "lines": [
+          241,
+          306
+        ],
+        "blob": "297e0d3b87abc3aa8ef86f8a9e39b108db2ac26d",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean#L241-L306",
+        "span_sha256": "39f7210bbdc0a0dcdb5188164ce63e9f47f849a66386f046b5a0971b6a44a777"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+        "lines": [
+          829,
+          861
+        ],
+        "blob": "297e0d3b87abc3aa8ef86f8a9e39b108db2ac26d",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean#L829-L861",
+        "span_sha256": "2742468b29a4d7b8771f47ce93b76ea2c4d6389e2ecb2d7288a1a985256efcfe"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+        "lines": [
+          178,
+          192
+        ],
+        "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L178-L192",
+        "span_sha256": "a5ebef5b46adfcb2025b6c066a0f4f3d9dfbb4ba6f54cf1d432d4db64d5fc9e7"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "The staged witness uses a degenerate geometric companion, zero section map and a graft onto row data."
+    ],
+    "alternatives": [
+      "Code contains separate seed and transported objects. Terminal elaborated instantiation is open."
+    ],
+    "limitations": [
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
+    ],
+    "verdict": "PARTIAL",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "representation_fidelity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation"
+    ],
+    "dimension": "representation_fidelity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N04",
     "question": "`MjAre`, `LamAre`, `kapR` are satisfied by copied definitions.",
-    "paper_location": null,
+    "paper_location": "N18 §4 p5",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
-    "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+    "names": [
+      "GlobalTheory.Mem.Top.DivRec.exists_divT",
+      "GlobalTheory.Mem.Top.DivRec.lamAre_of_eq",
+      "GlobalTheory.Mem.Top.DivRec.x0"
     ],
-    "verdict": "UNRESOLVED",
+    "locations": [
+      {
+        "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+        "lines": [
+          178,
+          192
+        ],
+        "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L178-L192",
+        "span_sha256": "a5ebef5b46adfcb2025b6c066a0f4f3d9dfbb4ba6f54cf1d432d4db64d5fc9e7"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+        "lines": [
+          51,
+          55
+        ],
+        "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L51-L55",
+        "span_sha256": "ac3946af9af5b805c9d9b2e29d3ac33621fe4b0e28c57e8cf654c6c1dd20a02b"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+        "lines": [
+          57,
+          121
+        ],
+        "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L57-L121",
+        "span_sha256": "5c56501681147a1f8cc86c995255884da892ee31b765d2b39e4ffabe04850d64"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "The kappa equality at the graft is reflexive. MjAre invokes exists_mjHTie with equality and HEq; LamAre uses the row tie and lamAre_of_eq."
+    ],
+    "alternatives": [
+      "A copied value may satisfy a substantive relation from its source."
+    ],
+    "limitations": [
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
+    ],
+    "verdict": "PARTIAL",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "representation_fidelity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation"
+    ],
+    "dimension": "representation_fidelity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N05",
     "question": "Substantive row-side `InGeo` and divisor-side geometry are not identified on the relevant path.",
-    "paper_location": null,
+    "paper_location": "N18 §5 pp5–6",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
+    "names": [
+      "GlobalTheory.Mem.Top.DivRec.exists_divT",
+      "GlobalTheory.Mem.Top.DivRec.geoOver_stages"
+    ],
+    "locations": [
+      {
+        "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+        "lines": [
+          178,
+          192
+        ],
+        "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L178-L192",
+        "span_sha256": "a5ebef5b46adfcb2025b6c066a0f4f3d9dfbb4ba6f54cf1d432d4db64d5fc9e7"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+        "lines": [
+          155,
+          166
+        ],
+        "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L155-L166",
+        "span_sha256": "bdd29ef4b7f4bae57639c1ac8b41e28e183ed5b49dbea9943cdee0bf9e10f216"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "The predicate admission and the lattice ties enter different slots."
+    ],
+    "alternatives": [
+      "The slice does not exclude a deeper realization bridge or identify all row-side geometry."
+    ],
     "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
     ],
     "verdict": "UNRESOLVED",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "representation_fidelity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation"
+    ],
+    "dimension": "representation_fidelity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N06",
     "question": "Listed geometric extraction lemmas are unused on the terminal proof route.",
-    "paper_location": null,
+    "paper_location": "N18 §6 pp6–7",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
+    "names": [
+      "Formalism.L2.DIV.linkDIV_at_words",
+      "Formalism.L2.DIV.slope_bound_of_word_facts"
+    ],
+    "locations": [
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          327,
+          339
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L327-L339",
+        "span_sha256": "579af3eaf36a115b98bfbdbce6d9483a04f5cde115e7d6ecc0eb6ac6e31c14e6"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          320,
+          325
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L320-L325",
+        "span_sha256": "fa54620aaeeabcc32977dd0d24946e38534bf26187d0825a6463ae57679f5f65"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "Only the declaration of slope_bound_of_word_facts was found by whole-src exact-text search."
+    ],
+    "alternatives": [
+      "Global absence of the geometric extraction lemmas from a proof term requires more evidence."
+    ],
     "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
     ],
     "verdict": "UNRESOLVED",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "explanatory_relevance"
+    "artifact_ids": [
+      "N18",
+      "source-navigation"
+    ],
+    "dimension": "explanatory_relevance",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N07",
     "question": "`setDiv` installs `hExpl6`; `h_eq` is reflexivity or transported from it.",
-    "paper_location": null,
+    "paper_location": "N18 §7 pp8–10",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
-    "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+    "names": [
+      "GlobalTheory.EX.OB.LedPart.ht",
+      "GlobalTheory.EX.OB.LedPart.pt",
+      "GlobalTheory.EX.OB.setDiv",
+      "GlobalTheory.EX.OB.divTr",
+      "Formalism.BasicNotions.DV.hExpl6",
+      "Formalism.L2.DIV.linkDIVt_of_rowsF"
     ],
-    "verdict": "UNRESOLVED",
+    "locations": [
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+        "lines": [
+          379,
+          379
+        ],
+        "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L379-L379",
+        "span_sha256": "2c17ad3d629aa9b13834974bfa05e817e6b859e718fead20466fc4a490943ff6"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+        "lines": [
+          381,
+          401
+        ],
+        "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L381-L401",
+        "span_sha256": "64f83c7b50bee0bf2de7ea131aa2c242432240eb5d70574c242e36eb92c2ed74"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+        "lines": [
+          25,
+          31
+        ],
+        "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L25-L31",
+        "span_sha256": "ffca4f03bbc117d2b6eb3ced2db075290739fd186b12a4fba82620d9558a32e3"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+        "lines": [
+          218,
+          218
+        ],
+        "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L218-L218",
+        "span_sha256": "4479e234bc42c26b62a7872fdf68967f52fc511b018d5385615388c0786fb118"
+      },
+      {
+        "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+        "lines": [
+          25,
+          27
+        ],
+        "blob": "0707e4d096763bfe3d58fae153dc5f0e5475c604",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean#L25-L27",
+        "span_sha256": "663beb1e72a8403c13562f4981b855623b479ee8d4a259ec6237587a17532828"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          656,
+          695
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L656-L695",
+        "span_sha256": "20d818d679e4eb1684c88ac5e6298078f97918602573f49642fcbc8a5ee1c268"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "The inspected point installs ht and closes h_eq by reflexivity. The family comparison reads Fm.h_eq."
+    ],
+    "alternatives": [
+      "Local construction is explicit. Identity of the terminal instantiated family remains source-level."
+    ],
+    "limitations": [
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
+    ],
+    "verdict": "SUPPORTED",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "representation_fidelity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation",
+      "frontier"
+    ],
+    "dimension": "representation_fidelity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N08",
     "question": "The lower/upper comparisons operate on the installed height and separate numerical inputs.",
-    "paper_location": null,
+    "paper_location": "N18 §§7–8 pp9–11",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
-    "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+    "names": [
+      "Formalism.L2.DIV.WordFacts",
+      "Formalism.L2.DIV.wordFacts_of",
+      "Formalism.L2.DIV.divClausesR_of",
+      "Formalism.L2.DIV.DivisionPackageFace.wordFacts",
+      "Formalism.L2.DIV.linkDIV_at_words"
     ],
-    "verdict": "UNRESOLVED",
+    "locations": [
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          128,
+          133
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L128-L133",
+        "span_sha256": "7e43fd6b0c5fde6773deeb78f7a2c3e93a25b0eba069a4e379fbe5c33237e247"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          135,
+          153
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L135-L153",
+        "span_sha256": "749e35bd3da21ac59fe57cd05086c57bb276eab6565d6180723df6d155b1b9d1"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+        "lines": [
+          184,
+          247
+        ],
+        "blob": "a61b39dd907ac9c5a935742838dc57b349ed0bbd",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean#L184-L247",
+        "span_sha256": "6831332f545f0e16d55cece332d6073a2d95fa2a22b136c5a9ba45e03a668cbc"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          633,
+          641
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L633-L641",
+        "span_sha256": "908f0d52be29cc34822a96fa6f5468f2ef69e5a0ff8127c895c4c0f6ea07bf8d"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          327,
+          339
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L327-L339",
+        "span_sha256": "579af3eaf36a115b98bfbdbce6d9483a04f5cde115e7d6ecc0eb6ac6e31c14e6"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "The source constructs independent argument slots for the lattice image, guarded pairing height and unconditional upper estimate."
+    ],
+    "alternatives": [
+      "Separate slots can share upstream dependencies. Mathematical independence remains open."
+    ],
+    "limitations": [
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
+    ],
+    "verdict": "SUPPORTED",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "explanatory_relevance"
+    "artifact_ids": [
+      "N18",
+      "source-navigation",
+      "frontier"
+    ],
+    "dimension": "explanatory_relevance",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N09",
     "question": "Removing/replacing the geometry leaves the relevant proof valid; removing/changing height breaks compilation. Split these into separate reproducible experiments.",
-    "paper_location": null,
+    "paper_location": "N18 §§2,10–11 pp4,13–15",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
-    "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+    "names": [
+      "GlobalTheory.EX.OB.setDiv",
+      "GlobalTheory.Mem.Top.Bl.GeoCl"
     ],
-    "verdict": "UNRESOLVED",
+    "locations": [
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+        "lines": [
+          25,
+          31
+        ],
+        "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L25-L31",
+        "span_sha256": "ffca4f03bbc117d2b6eb3ced2db075290739fd186b12a4fba82620d9558a32e3"
+      },
+      {
+        "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+        "lines": [
+          21,
+          24
+        ],
+        "blob": "7cfb8527d7a0d9460a1bb6f879bdc9eb0d24deb4",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean#L21-L24",
+        "span_sha256": "df21afdf23efc2c15c999cbab72b1b6d9f043bb4d3475d9254485221529f3aab"
+      }
+    ],
+    "evidence": "E0",
+    "observations": [
+      "M01 geometry replacement and M04 height perturbation on actual RH were not run."
+    ],
+    "alternatives": [
+      "Synthetic compiler negatives and a conditional control do not substitute for those experiments."
+    ],
+    "limitations": [
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
+    ],
+    "verdict": "BLOCKED",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "formal_validity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation"
+    ],
+    "dimension": "formal_validity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N10",
     "question": "The installed height entails a tautology rather than a proof of RH. Evaluate against actual quantified statements and proof-producing dependencies, not names.",
-    "paper_location": null,
+    "paper_location": "N18 §§8,10–13 pp11–16",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
+    "names": [
+      "Formalism.L2.DIV.divClausesR_of",
+      "Formalism.L2.DIV.WordFacts",
+      "Formalism.L2.DIV.linkDIV_at_words"
+    ],
+    "locations": [
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+        "lines": [
+          184,
+          247
+        ],
+        "blob": "a61b39dd907ac9c5a935742838dc57b349ed0bbd",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean#L184-L247",
+        "span_sha256": "6831332f545f0e16d55cece332d6073a2d95fa2a22b136c5a9ba45e03a668cbc"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          128,
+          133
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L128-L133",
+        "span_sha256": "7e43fd6b0c5fde6773deeb78f7a2c3e93a25b0eba069a4e379fbe5c33237e247"
+      },
+      {
+        "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+        "lines": [
+          327,
+          339
+        ],
+        "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L327-L339",
+        "span_sha256": "579af3eaf36a115b98bfbdbce6d9483a04f5cde115e7d6ecc0eb6ac6e31c14e6"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "The assignment settles one equality. The guarded norm bound and the upper estimate still have suppliers."
+    ],
+    "alternatives": [
+      "A possible equivalent target in upstream inputs and a mismatch of interpretation require different evidence."
+    ],
     "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
     ],
     "verdict": "UNRESOLVED",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "formal_validity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation",
+      "frontier"
+    ],
+    "dimension": "formal_validity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   },
   {
     "id": "N11",
     "question": "Appendix A reproduces the alleged failure mode. Check its complete theorem type and explicit `hRH` premise; distinguish illustrative model from reproduction of a closed RH proof.",
-    "paper_location": "Appendix A",
+    "paper_location": "N18 Appendix A pp17–18",
     "scope": "original submission; terminal status requires a compiled route",
     "source_revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
-    "names": [],
-    "locations": [],
-    "evidence": "E0",
-    "observations": [],
-    "alternatives": [],
-    "limitations": [
-      "Attribution follows the supplied contract pending edition verification."
+    "names": [
+      "riemannHypothesis"
     ],
-    "verdict": "UNRESOLVED",
+    "locations": [
+      {
+        "file": "src/Main.lean",
+        "lines": [
+          4,
+          4
+        ],
+        "blob": "dbd5db70bc11b35f18fa5751216ab335321e7bfc",
+        "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L4-L4",
+        "span_sha256": "0cb57294289cc553aaf3e8145a760bd183c2ea66d3093e064234173d668f7e7c"
+      }
+    ],
+    "evidence": "E1",
+    "observations": [
+      "In the inspected appendix claimed_rh takes hRH explicitly. Its conclusion is the conjunction of an existential bundle certificate and RH. Its final component is hRH."
+    ],
+    "alternatives": [
+      "This demonstrates a conditional model. The original terminal declaration has no such explicit binder."
+    ],
+    "limitations": [
+      "Page attribution is exclusively to N18. All RH observations are E1 or lower."
+    ],
+    "verdict": "PARTIAL",
     "reviewer": "Codex",
-    "artifact_ids": [],
-    "dimension": "formal_validity"
+    "artifact_ids": [
+      "N18",
+      "source-navigation"
+    ],
+    "dimension": "formal_validity",
+    "requested_edition_status": "BLOCKED_SOURCE"
   }
 ]

@@ -6,5 +6,575 @@
     "reconstruction": "aa9c86bf2a7d29b08575641fecea19a2a603e87c",
     "nielsen_digest_as_supplied": "ddb41b45cc430cd7ee586935c555f6cba8de930c128d5db3716ffdb0de99ebaa"
   },
-  "inputs": []
+  "inputs": [
+    {
+      "id": "original",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis",
+      "revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+      "date": "2026-11-20T09:36:09-05:00",
+      "tree": "e517b335d21898fd2506ad538a1e1775c0aaa4e4",
+      "files": {
+        "lean-toolchain": {
+          "blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+          "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+        },
+        "lake-manifest.json": {
+          "blob": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+          "sha256": "fee57ee9ed399d0a638ca955e5ad40a37a36eeb9b6dfd9f5964114fa7bbe4774"
+        },
+        "lakefile.toml": {
+          "blob": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+          "sha256": "b831ad8cac0babb7bf713433259bdfe5163e58c90734e86d71536d4e30ddec4c"
+        }
+      },
+      "redistribution": "No explicit license on submission; no source redistributed.",
+      "lean": "v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "subtree": "src",
+      "subtree_oid": "b41b516b1f7baee4d83ced235ecc71fd43c97695"
+    },
+    {
+      "id": "mirror",
+      "url": "https://github.com/TomasOrtega/RH",
+      "revision": "a6ac91a412dcbaab31801355ec5707024a71bf65",
+      "date": "2026-11-20T09:18:25-05:00",
+      "tree": "eb302ce590186ade2ea60696aa111278c88e54d6",
+      "files": {},
+      "redistribution": "metadata only",
+      "subtree": "extracted/lean/src",
+      "subtree_oid": "b41b516b1f7baee4d83ced235ecc71fd43c97695"
+    },
+    {
+      "id": "reconstruction",
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction",
+      "revision": "aa9c86bf2a7d29b08575641fecea19a2a603e87c",
+      "date": "2026-11-24T09:27:32-07:00",
+      "tree": "cb7a7e566cb111fef0cb0c79a23c7e9f4eb26269",
+      "files": {
+        "LICENSE": {
+          "blob": "13ca539f377dc705af32b8d2ce89262298ea2f06",
+          "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+        },
+        "docs/PROOF_DEPENDENCY_MAP.md": {
+          "blob": "69606f04d58f65ddd70297c225aa97514041dead",
+          "sha256": "37e466752859677fd955dc79622a1422be4028b26728265c4c3ad9949ec298e1"
+        },
+        "docs/STATUS.md": {
+          "blob": "e85dac0f1bb0be0bf78845611e1241dcb5c618b9",
+          "sha256": "3ee24762b5296a2fa3defd30ee70cef2c2179e72e415a0a0270952878c869231"
+        },
+        "docs/EXTERNAL_THEOREMS.md": {
+          "blob": "61007e771e069e9ce8af4cfbcc0ca3f6a76dda93",
+          "sha256": "bbde71325aae06a1e615e891cc22de0d9f56ebf2b6693433062dc65273117b46"
+        },
+        "audit/README.md": {
+          "blob": "3b71d188028de717f719910bd7b9336441482942",
+          "sha256": "1a48e92a95681e629ffaeeb82f4c62dc6b93e10bb77d03b4869742d350e88ef8"
+        },
+        "manuscript/sec3_accounting.tex": {
+          "blob": "0897de0df564cafdbd855081950a7f3062f171ff",
+          "sha256": "1a0d690653edf06574d77486673eea07ed8931bcd6cbb309e0f9fbc5e1a8257e"
+        },
+        "manuscript/sec13_frame.tex": {
+          "blob": "3858646734b97420e554b064a721f55f97becc5b",
+          "sha256": "caab7461d85f578b6222d14717d88b698d10062980bdecdba1727244e17b7b2b"
+        },
+        "manuscript/sec14_bessel.tex": {
+          "blob": "694190dfc0ade05073e3bdfcf5807d1e854fec01",
+          "sha256": "a5e8e98ebc11f11d557d348f56473646c6f0e2fb1c5845108c59ca52ef466185"
+        },
+        "manuscript/sec15_heights.tex": {
+          "blob": "4b9af37aca15b27e30f9001f60bb1ab1a0244633",
+          "sha256": "8812dd53e24c5f6b50e5cfc3740e72e8b8bbbbe9260ec03cc33fa8e8e8f8f02f"
+        },
+        "manuscript/sec18_assembly.tex": {
+          "blob": "9b5910ad5c109ae1950c648e02f3ed02689b9f56",
+          "sha256": "b6b7fe2781f122477ad3881323ccbbcc1af91fef81d67fd1a1185313a5e08b6d"
+        }
+      },
+      "redistribution": "metadata only",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "K7-Lean",
+      "url": "https://github.com/Arithmon/K7-Lean",
+      "revision": "424bb7d8588a2ac06988d3a19fbc51a5c62bc43c",
+      "date": "2026-10-22T18:01:04+02:00",
+      "tree": "47f3bfedef74909428e34467a062688ba9f2eb18",
+      "files": {
+        "Verification/Policy.lean": {
+          "blob": "c82a0740e8cc5c5c8f46df7c69ef6bcb00058337",
+          "sha256": "3ea36f2847ce01b57a41d13487a90315f8e33fc61100cff0ef92148e582f265f"
+        },
+        "Verification/AxiomAudit.lean": {
+          "blob": "8182adf9aec7673bc65b19d5d9e5d2e04238efa5",
+          "sha256": "00961bff7b380bff41b9df4b484c1abddfb474053f3c6226ad078cce714ba511"
+        },
+        "scripts/proof_inventory.py": {
+          "blob": "1c019087cdfa06c12f2baba77ed109e945df8831",
+          "sha256": "420d3eb5d6e30a7daf390773d6cdfcdb0fb6c6cbd3904783a15480d156029106"
+        },
+        "docs/proof-guide.md": {
+          "blob": "891f1fd829b00ff2084eb67c74a768bd049e0d25",
+          "sha256": "346e8a78df5adb7ce1f1d4d5ed579ff399034ebe0c5580d0aa415883655dde4e"
+        }
+      },
+      "redistribution": "metadata only"
+    },
+    {
+      "id": "K7",
+      "url": "https://github.com/Arithmon/K7",
+      "revision": "8765df25ba9f077b3865d4b19affb6b93db58456",
+      "date": "2026-11-26T18:58:37+01:00",
+      "tree": "7a3ebb85735c79783b5713cd538eb26cf937ecee",
+      "files": {
+        "docs/analytic_status.md": {
+          "blob": "1b90b00d97c7318504c19dd16a572f4d39784bda",
+          "sha256": "395e75c1d5349ac4f2506d3fbf339d07a1bf47d8ad632acf34b935f406f2f567"
+        },
+        "publications/ERRATUM_v3.5.md": {
+          "blob": "62199e925c358341c4614e110a050f1b3235ceda",
+          "sha256": "e03d77bf78bdcc6d2c3c8ae243968589786464a759451e427fbbccc1dd2c6b07"
+        }
+      },
+      "redistribution": "metadata only"
+    },
+    {
+      "id": "MATH-AI",
+      "url": "https://github.com/Arithmon/MATH-AI",
+      "revision": "de8e4853d65519b4dedabf08fcb43167f8fb7cd3",
+      "date": "2026-10-03T11:06:13+02:00",
+      "tree": "3b7269480f475f98dcafae0ce9eb66300e65029d",
+      "files": {
+        "verification/verify.py": {
+          "blob": "d6114c785ca1b9f5af18f3433c165b63480683a8",
+          "sha256": "e0e834b1055e44230e20b4263f2aaa885abea1e20816d4f1472588a1ebbfe872"
+        },
+        "README.md": {
+          "blob": "e77570e99e54a6873fcb38b12ac2a8746f789c2c",
+          "sha256": "af5acad0d655606fe01f4bfa24226d975e553e7ec373255eebd4c1ebb9d6fb3f"
+        }
+      },
+      "redistribution": "metadata only",
+      "doi": "10.5281/zenodo.23117970"
+    },
+    {
+      "id": "Lean",
+      "url": "https://github.com/Arithmon/Lean",
+      "revision": "89b7747d247397dc3f5a9ed2fcdfbc11aa93505c",
+      "date": "2026-10-27T11:47:42+01:00",
+      "tree": "5b543b0b30c9298cc9693c00add199b70ba9776c",
+      "files": {
+        "README.md": {
+          "blob": "8d29e7384715dbba495ad7d9ebfcc47e82e6be1c",
+          "sha256": "c17d09a0a816f73687700a545313ae95b1086e32f19df5ae50eabd8fd6d15e2c"
+        }
+      },
+      "redistribution": "metadata only"
+    },
+    {
+      "id": "original",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis",
+      "revision": "40e56bab026552e089d7afcfeff08d2defb9c005",
+      "date": "2026-11-20T09:36:09-05:00",
+      "tree": "e517b335d21898fd2506ad538a1e1775c0aaa4e4",
+      "files": {
+        "lean-toolchain": {
+          "blob": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+          "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+        },
+        "lake-manifest.json": {
+          "blob": "b4d1ec31575a26b2159ec3a262b482bc051f3f6f",
+          "sha256": "fee57ee9ed399d0a638ca955e5ad40a37a36eeb9b6dfd9f5964114fa7bbe4774"
+        },
+        "lakefile.toml": {
+          "blob": "07e85dc8afcf28b4885a8f092154c8b74c8cf800",
+          "sha256": "b831ad8cac0babb7bf713433259bdfe5163e58c90734e86d71536d4e30ddec4c"
+        }
+      },
+      "redistribution": "No explicit license on submission; no source redistributed.",
+      "lean": "v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "subtree": "src",
+      "subtree_oid": "b41b516b1f7baee4d83ced235ecc71fd43c97695"
+    },
+    {
+      "id": "mirror",
+      "url": "https://github.com/TomasOrtega/RH",
+      "revision": "a6ac91a412dcbaab31801355ec5707024a71bf65",
+      "date": "2026-11-20T09:18:25-05:00",
+      "tree": "eb302ce590186ade2ea60696aa111278c88e54d6",
+      "files": {},
+      "redistribution": "metadata only",
+      "subtree": "extracted/lean/src",
+      "subtree_oid": "b41b516b1f7baee4d83ced235ecc71fd43c97695"
+    },
+    {
+      "id": "reconstruction",
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction",
+      "revision": "aa9c86bf2a7d29b08575641fecea19a2a603e87c",
+      "date": "2026-11-24T09:27:32-07:00",
+      "tree": "cb7a7e566cb111fef0cb0c79a23c7e9f4eb26269",
+      "files": {
+        "LICENSE": {
+          "blob": "13ca539f377dc705af32b8d2ce89262298ea2f06",
+          "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+        },
+        "docs/PROOF_DEPENDENCY_MAP.md": {
+          "blob": "69606f04d58f65ddd70297c225aa97514041dead",
+          "sha256": "37e466752859677fd955dc79622a1422be4028b26728265c4c3ad9949ec298e1"
+        },
+        "docs/STATUS.md": {
+          "blob": "e85dac0f1bb0be0bf78845611e1241dcb5c618b9",
+          "sha256": "3ee24762b5296a2fa3defd30ee70cef2c2179e72e415a0a0270952878c869231"
+        },
+        "docs/EXTERNAL_THEOREMS.md": {
+          "blob": "61007e771e069e9ce8af4cfbcc0ca3f6a76dda93",
+          "sha256": "bbde71325aae06a1e615e891cc22de0d9f56ebf2b6693433062dc65273117b46"
+        },
+        "audit/README.md": {
+          "blob": "3b71d188028de717f719910bd7b9336441482942",
+          "sha256": "1a48e92a95681e629ffaeeb82f4c62dc6b93e10bb77d03b4869742d350e88ef8"
+        },
+        "manuscript/sec3_accounting.tex": {
+          "blob": "0897de0df564cafdbd855081950a7f3062f171ff",
+          "sha256": "1a0d690653edf06574d77486673eea07ed8931bcd6cbb309e0f9fbc5e1a8257e"
+        },
+        "manuscript/sec13_frame.tex": {
+          "blob": "3858646734b97420e554b064a721f55f97becc5b",
+          "sha256": "caab7461d85f578b6222d14717d88b698d10062980bdecdba1727244e17b7b2b"
+        },
+        "manuscript/sec14_bessel.tex": {
+          "blob": "694190dfc0ade05073e3bdfcf5807d1e854fec01",
+          "sha256": "a5e8e98ebc11f11d557d348f56473646c6f0e2fb1c5845108c59ca52ef466185"
+        },
+        "manuscript/sec15_heights.tex": {
+          "blob": "4b9af37aca15b27e30f9001f60bb1ab1a0244633",
+          "sha256": "8812dd53e24c5f6b50e5cfc3740e72e8b8bbbbe9260ec03cc33fa8e8e8f8f02f"
+        },
+        "manuscript/sec18_assembly.tex": {
+          "blob": "9b5910ad5c109ae1950c648e02f3ed02689b9f56",
+          "sha256": "b6b7fe2781f122477ad3881323ccbbcc1af91fef81d67fd1a1185313a5e08b6d"
+        }
+      },
+      "redistribution": "metadata only",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "K7-Lean",
+      "url": "https://github.com/Arithmon/K7-Lean",
+      "revision": "424bb7d8588a2ac06988d3a19fbc51a5c62bc43c",
+      "date": "2026-10-22T18:01:04+02:00",
+      "tree": "47f3bfedef74909428e34467a062688ba9f2eb18",
+      "files": {
+        "Verification/Policy.lean": {
+          "blob": "c82a0740e8cc5c5c8f46df7c69ef6bcb00058337",
+          "sha256": "3ea36f2847ce01b57a41d13487a90315f8e33fc61100cff0ef92148e582f265f"
+        },
+        "Verification/AxiomAudit.lean": {
+          "blob": "8182adf9aec7673bc65b19d5d9e5d2e04238efa5",
+          "sha256": "00961bff7b380bff41b9df4b484c1abddfb474053f3c6226ad078cce714ba511"
+        },
+        "scripts/proof_inventory.py": {
+          "blob": "1c019087cdfa06c12f2baba77ed109e945df8831",
+          "sha256": "420d3eb5d6e30a7daf390773d6cdfcdb0fb6c6cbd3904783a15480d156029106"
+        },
+        "docs/proof-guide.md": {
+          "blob": "891f1fd829b00ff2084eb67c74a768bd049e0d25",
+          "sha256": "346e8a78df5adb7ce1f1d4d5ed579ff399034ebe0c5580d0aa415883655dde4e"
+        }
+      },
+      "redistribution": "metadata only"
+    },
+    {
+      "id": "K7",
+      "url": "https://github.com/Arithmon/K7",
+      "revision": "8765df25ba9f077b3865d4b19affb6b93db58456",
+      "date": "2026-11-26T18:58:37+01:00",
+      "tree": "7a3ebb85735c79783b5713cd538eb26cf937ecee",
+      "files": {
+        "docs/analytic_status.md": {
+          "blob": "1b90b00d97c7318504c19dd16a572f4d39784bda",
+          "sha256": "395e75c1d5349ac4f2506d3fbf339d07a1bf47d8ad632acf34b935f406f2f567"
+        },
+        "publications/ERRATUM_v3.5.md": {
+          "blob": "62199e925c358341c4614e110a050f1b3235ceda",
+          "sha256": "e03d77bf78bdcc6d2c3c8ae243968589786464a759451e427fbbccc1dd2c6b07"
+        }
+      },
+      "redistribution": "metadata only"
+    },
+    {
+      "id": "MATH-AI",
+      "url": "https://github.com/Arithmon/MATH-AI",
+      "revision": "de8e4853d65519b4dedabf08fcb43167f8fb7cd3",
+      "date": "2026-10-03T11:06:13+02:00",
+      "tree": "3b7269480f475f98dcafae0ce9eb66300e65029d",
+      "files": {
+        "verification/verify.py": {
+          "blob": "d6114c785ca1b9f5af18f3433c165b63480683a8",
+          "sha256": "e0e834b1055e44230e20b4263f2aaa885abea1e20816d4f1472588a1ebbfe872"
+        },
+        "README.md": {
+          "blob": "e77570e99e54a6873fcb38b12ac2a8746f789c2c",
+          "sha256": "af5acad0d655606fe01f4bfa24226d975e553e7ec373255eebd4c1ebb9d6fb3f"
+        }
+      },
+      "redistribution": "metadata only",
+      "doi": "10.5281/zenodo.23117970"
+    },
+    {
+      "id": "Lean",
+      "url": "https://github.com/Arithmon/Lean",
+      "revision": "89b7747d247397dc3f5a9ed2fcdfbc11aa93505c",
+      "date": "2026-10-27T11:47:42+01:00",
+      "tree": "5b543b0b30c9298cc9693c00add199b70ba9776c",
+      "files": {
+        "README.md": {
+          "blob": "8d29e7384715dbba495ad7d9ebfcc47e82e6be1c",
+          "sha256": "c17d09a0a816f73687700a545313ae95b1086e32f19df5ae50eabd8fd6d15e2c"
+        }
+      },
+      "redistribution": "metadata only"
+    }
+  ],
+  "snapshot_date": "2026-11-26",
+  "audit_checkpoint_date": "2026-11-27",
+  "policy": "Source pointers and fingerprints only. Obtain documents and Git objects from their publishers. No third-party redistribution in this repository.",
+  "snapshots": [
+    {
+      "id": "guide.html",
+      "url": "https://alexisdpc.github.io/riemann/sources.html",
+      "sha256": "d7165f6f8afef59411e178bb8e27590235e34a4d01b19daaef5387eec3f4686f",
+      "bytes": 343234,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "toledo.html",
+      "url": "https://carlostoledo.co/reports/alpoge-grh.html",
+      "sha256": "0341d539472f37ba88c13e94cb98330dfcce14f127c79cf7540b6dce19bc2b01",
+      "bytes": 256450,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "community.html",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "sha256": "000f82acbb362ff1e7e367c106dc756292d1a645e5adf255edb0db1250318808",
+      "bytes": 8064,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "remark.pdf",
+      "url": "https://alpo.ge/remark.pdf",
+      "sha256": "3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d",
+      "bytes": 245114,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "jaswal.pdf",
+      "url": "https://hexagonmath.org/pdf/2611.00799v1",
+      "sha256": "ed3219310e356ef99dad8acb6a2a63ed92df18bd8a73f0dfef63ba5a4e8e57a7",
+      "bytes": 893650,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "nielsen-landing.html",
+      "url": "https://philpapers.org/rec/NIEIOT-2",
+      "status": "BLOCKED_SOURCE",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "nielsen-candidate.pdf",
+      "url": "https://philarchive.org/archive/NIEIOT-2",
+      "status": "BLOCKED_SOURCE",
+      "detail": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "issues.json",
+      "url": "https://api.github.com/repos/jimjamzola/RH-Alpoge-Reconstruction/issues?state=all&per_page=100",
+      "sha256": "178103a730d11cedb44395014ff2c0c27e09a5c620fac1404c588b5496076c75",
+      "bytes": 48831,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "toledo-head.json",
+      "url": "https://api.github.com/repos/carlostoledo1891/cert-machine/commits/main",
+      "sha256": "8b18f78b5f02711811e2c3513afb3008c2b3bd11a0ec26fe96df0b445a686b77",
+      "bytes": 5539,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "community-head.json",
+      "url": "https://api.github.com/repos/leanprover-community/riemann-hypothesis/commits/main",
+      "sha256": "bacf749a56ce484266818eece2f046b6cd98e9b9a51a57082d1fb712e7023d71",
+      "bytes": 340967,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "reconstruction-head.json",
+      "url": "https://api.github.com/repos/jimjamzola/RH-Alpoge-Reconstruction/commits/main",
+      "sha256": "a9c70a085dfa7b6773342ab79e9dc95053465fd236bafc0f75b1b65dcb573c5c",
+      "bytes": 7351,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "toledo-route-reading.json",
+      "url": "https://raw.githubusercontent.com/carlostoledo1891/cert-machine/3771b84e4065403cc9e31fd17ba1eb975ced99cd/corpus/alpoge-grh/route-reading.json",
+      "sha256": "cb433b4a19c1bef7cc35cc945ef5d0a6d058a0864907091735fd8f017828170f",
+      "bytes": 5031,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "toledo-alpoge-grh-lean.json",
+      "url": "https://raw.githubusercontent.com/carlostoledo1891/cert-machine/3771b84e4065403cc9e31fd17ba1eb975ced99cd/certs/alpoge-grh-lean.json",
+      "sha256": "190b8e095ec4d9652015e212aa9f765a698e77e1f62526a481b2ae4a056d4b0f",
+      "bytes": 23626,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "toledo-check-alpoge-grh.py",
+      "url": "https://raw.githubusercontent.com/carlostoledo1891/cert-machine/3771b84e4065403cc9e31fd17ba1eb975ced99cd/tools/check-alpoge-grh.py",
+      "sha256": "c0d5c8e1867cfc21881d550ab9652f5fdf33442a597a75c1c132f86f169ba7fd",
+      "bytes": 45427,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "toledo-runpod-alpoge-grh-p2.sh",
+      "url": "https://raw.githubusercontent.com/carlostoledo1891/cert-machine/3771b84e4065403cc9e31fd17ba1eb975ced99cd/tools/runpod-alpoge-grh-p2.sh",
+      "sha256": "3a8c334c78a860a716d2706126cb76f27ba73741fd4ce3ae43e6ab8d91e48869",
+      "bytes": 25061,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "toledo-DEVIATIONS.md",
+      "url": "https://raw.githubusercontent.com/carlostoledo1891/cert-machine/3771b84e4065403cc9e31fd17ba1eb975ced99cd/corpus/alpoge-grh/DEVIATIONS.md",
+      "sha256": "d19bdf4ab7b28c42d0a883cc9cf8652c74fea2a2f68464955e9c25696e06641c",
+      "bytes": 13122,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "community-NOTES.md",
+      "url": "https://raw.githubusercontent.com/leanprover-community/riemann-hypothesis/3ad0b4b58709ee1275b7020c90ba97eb1eabd6e5/verification/NOTES.md",
+      "status": "BLOCKED_SOURCE",
+      "detail": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "community-lean-toolchain",
+      "url": "https://raw.githubusercontent.com/leanprover-community/riemann-hypothesis/3ad0b4b58709ee1275b7020c90ba97eb1eabd6e5/lean-toolchain",
+      "sha256": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+      "bytes": 29,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "community-README.md",
+      "url": "https://raw.githubusercontent.com/leanprover-community/riemann-hypothesis/3ad0b4b58709ee1275b7020c90ba97eb1eabd6e5/README.md",
+      "sha256": "287f27dfe3b73a109524676be0da0aadd4c0ee48e05415c544dbb752c74a3331",
+      "bytes": 5528,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "reconstruction-STATUS.md",
+      "url": "https://raw.githubusercontent.com/jimjamzola/RH-Alpoge-Reconstruction/9eefc08b0819728d4dd2ef0568b49a61251af111/docs/STATUS.md",
+      "sha256": "e8f4445f1639f10e071353f83a516f289cfe61e0b39f8d4c1cf41a52082d04d5",
+      "bytes": 10713,
+      "status": "RETRIEVED"
+    },
+    {
+      "id": "toledo-snapshot-revision",
+      "revision": "3771b84e4065403cc9e31fd17ba1eb975ced99cd",
+      "committed": "2026-11-26T03:19:55Z"
+    },
+    {
+      "id": "community-snapshot-revision",
+      "revision": "3ad0b4b58709ee1275b7020c90ba97eb1eabd6e5",
+      "committed": "2026-11-26T13:39:51Z"
+    },
+    {
+      "id": "reconstruction-snapshot-revision",
+      "revision": "9eefc08b0819728d4dd2ef0568b49a61251af111",
+      "committed": "2026-11-25T19:06:28Z"
+    },
+    {
+      "id": "archive-NOTES",
+      "url": "https://raw.githubusercontent.com/leanprover-community/riemann-hypothesis/0ca81d6329f57a9987329221c974350bdc370e4d/verification/NOTES.md",
+      "sha256": "51c256c1e67255ee2f47f080ef36630d8fd4b17962480e028a8719762d122760",
+      "status": "RETRIEVED"
+    }
+  ],
+  "nielsen": [
+    {
+      "id": "N17",
+      "status": "BLOCKED_SOURCE",
+      "pages": 17,
+      "date": "2026-11-25",
+      "expected_sha256": "ddb41b45cc430cd7ee586935c555f6cba8de930c128d5db3716ffdb0de99ebaa",
+      "url": "https://philpapers.org/rec/NIEIOT-2",
+      "search": "93 local PDF candidates hashed in four document directories. Publisher endpoints returned HTTP 403. Maintainer asked for original."
+    },
+    {
+      "id": "N18",
+      "status": "VERIFIED_DISTINCT_INPUT",
+      "pages": 18,
+      "printed_date": "2026-11-25",
+      "metadata_created": "2026-11-26T09:57:22+01:00",
+      "sha256": "28b79f1cb531d375ad5164b96bdc66d6b23abf046ae29f49e962b1560cba7763",
+      "provenance": "Local maintainer copy. Compare the bytes with sha256sum and pages with pdfinfo. Citation and interpretation limited to this copy."
+    }
+  ],
+  "issues": [
+    {
+      "number": 9,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/pull/9",
+      "title": "Check of the K1 shortcut (§17.4.3), with the archive's LemmaK and a standalone extract",
+      "updated": "2026-11-25T16:57:02Z"
+    },
+    {
+      "number": 8,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/issues/8",
+      "title": "Theorem 14.67 (p. 189): an identity term can also be counted as nongeneric",
+      "updated": "2026-11-25T15:35:12Z"
+    },
+    {
+      "number": 7,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/issues/7",
+      "title": "Section 17, \"The effective cohomology bound\" (the shortcut for K1): steps checked and three questions",
+      "updated": "2026-11-25T14:28:37Z"
+    },
+    {
+      "number": 6,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/pull/6",
+      "title": "Give appropriate credit",
+      "updated": "2026-11-25T11:26:44Z"
+    },
+    {
+      "number": 5,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/issues/5",
+      "title": "Section 17: character evaluation is not injective in (Count) => (PropGK)",
+      "updated": "2026-11-25T10:46:29Z"
+    },
+    {
+      "number": 4,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/pull/4",
+      "title": "Shorten three manuscript arguments and correct the top-set probabilities",
+      "updated": "2026-11-25T10:37:18Z"
+    },
+    {
+      "number": 3,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/issues/3",
+      "title": "Three checks against the community repository: the commit to cite, V17, and cited names that left `main`",
+      "updated": "2026-11-25T06:02:11Z"
+    },
+    {
+      "number": 2,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/issues/2",
+      "title": "Sharper integrated deficit bound in Section 13 (frame theorem)",
+      "updated": "2026-11-25T04:20:51Z"
+    },
+    {
+      "number": 1,
+      "url": "https://github.com/jimjamzola/RH-Alpoge-Reconstruction/issues/1",
+      "title": "H-rat vs the Lean code",
+      "updated": "2026-11-24T18:04:56Z"
+    }
+  ]
 }

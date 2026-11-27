@@ -1,0 +1,2313 @@
+{
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "level": "E1",
+  "nodes": {
+    "GlobalTheory.Mem.R3.Rw.bkOf": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsDivStageOfPk.lean",
+      "lines": [
+        33,
+        38
+      ],
+      "blob": "2a921c8be384426cf7ec93b34e0e993994f856ee",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsDivStageOfPk.lean#L33-L38",
+      "span_sha256": "9fc92198befef496ea7852c4213c61942ec2ac5aa223366f673ec46d578d8f52"
+    },
+    "GlobalTheory.Mem.R3.Rw.bkOf_spec": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsDivStageOfPk.lean",
+      "lines": [
+        40,
+        48
+      ],
+      "blob": "2a921c8be384426cf7ec93b34e0e993994f856ee",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ExistsDivStageOfPk.lean#L40-L48",
+      "span_sha256": "d3017548dd34492e66650bd5d7869ba53c781c108867e697997223c2f0f81d11"
+    },
+    "Formalism.L2.DIV.DivisionPackageFace.ofOpen": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridgeMkF.lean",
+      "lines": [
+        15,
+        65
+      ],
+      "blob": "bfcc5b2f50a872f772787639e7ddcc19ed383db2",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridgeMkF.lean#L15-L65",
+      "span_sha256": "68843dc0ca73995a4b9f784f40d029a6ea0045ba1132fa7671a75adbf7af62c1"
+    },
+    "Formalism.L2.DIV.Arith4S.arithClause_rec": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/ArithClauseRec.lean",
+      "lines": [
+        22,
+        62
+      ],
+      "blob": "bfc4004928cfcb5de850368628abc9642c5c1d04",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ArithClauseRec.lean#L22-L62",
+      "span_sha256": "ab6f5ac163de7a8923d197ed202b3b4be12ca21a41260d23fcefdd3a2d9800bd"
+    },
+    "Formalism.L2.DIV.Arith4S.c0F": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/ArithClauseRec.lean",
+      "lines": [
+        11,
+        11
+      ],
+      "blob": "bfc4004928cfcb5de850368628abc9642c5c1d04",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ArithClauseRec.lean#L11-L11",
+      "span_sha256": "4e791c1cb7aa5f66dcdf00ad2bc668a87c52b799809b11e5989b099f7ca86b68"
+    },
+    "Formalism.L2.DIV.Arith4S.arithAt_rec": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/EigenvalueSumLeClosedOf.lean",
+      "lines": [
+        1994,
+        2033
+      ],
+      "blob": "6530fe0d24df3accbbb9470368f5bebe8ff9babf",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/EigenvalueSumLeClosedOf.lean#L1994-L2033",
+      "span_sha256": "cb4b766b71ed495327c654ae05fc9b61bef3297e7085311ac7ed1ca1bb63d62b"
+    },
+    "GlobalTheory.ColRows.rowsBody_of_kerTies": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemberRowsOfKernelDatumSizes.lean",
+      "lines": [
+        10,
+        38
+      ],
+      "blob": "ed670c814e5be63694acbee70b883bb00fac231a",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemberRowsOfKernelDatumSizes.lean#L10-L38",
+      "span_sha256": "b04a693ea1e283e8e9af84040ce7f3990e781fe2bbdd8bece9d514fe85025b2b"
+    },
+    "GlobalTheory.T.frames_tilde_gamma_values_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvIpAtLeNormAtSqStatement.lean",
+      "lines": [
+        13,
+        14
+      ],
+      "blob": "07154f0df23fb2dba5e02295f0132ed068f51c7e",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvIpAtLeNormAtSqStatement.lean#L13-L14",
+      "span_sha256": "6ef5429a84382f4ca1c79ccf405bef18088f785878bb2852f8ba5ec80e5781cb"
+    },
+    "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvIpAtLeNormAtSq.lean",
+      "lines": [
+        16,
+        40
+      ],
+      "blob": "b7eb2cb941f8f0177c293432d1247d4151d5e1ed",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EvIpAtLeNormAtSq.lean#L16-L40",
+      "span_sha256": "aae133668d38577f8027dbe15f20a29e658a6a694f3bd3aa6101d4190ab0bb13"
+    },
+    "GlobalTheory.ColEvNorm.ipAt_le_of_ties": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FramesTildeGammaValues.lean",
+      "lines": [
+        38,
+        97
+      ],
+      "blob": "2dd08271cc2b972c047456ffb542057acc04005a",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FramesTildeGammaValues.lean#L38-L97",
+      "span_sha256": "11c4c1cd966017f6d24136a37466be2db110a40db48a1697632c085ccd477e2e"
+    },
+    "GlobalTheory.T.classSum_le_frameNorm_sq_good_part": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ClassSumLeFrameNormSqGoodPartStatement.lean",
+      "lines": [
+        8,
+        9
+      ],
+      "blob": "2eb82d965590ce36029b9c94e74da56ee265723b",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ClassSumLeFrameNormSqGoodPartStatement.lean#L8-L9",
+      "span_sha256": "8b49983d5c03331f57c5f46c5042204798d7fb0940e262c688ab1aa4f040b55a"
+    },
+    "GlobalTheory.ClassSumLevel.classSum_le_normAt_sq": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ClassSumLeFrameNormSqGoodPart.lean",
+      "lines": [
+        30,
+        83
+      ],
+      "blob": "88bc4225811fcd9c983e64c457099c370c919775",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ClassSumLeFrameNormSqGoodPart.lean#L30-L83",
+      "span_sha256": "a57bd3ea73ddb082b6f064342c05cb785174aaf4cd96a260ab5e81c3bb5d7a4c"
+    },
+    "Formalism.MainNotions.LinkDIV_at": {
+      "file": "src/Formalism/SharpRestriction/GlobalTheoremInputs.lean",
+      "lines": [
+        77,
+        89
+      ],
+      "blob": "ba31f5120ed089d48968754ae577427912d467c5",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalTheoremInputs.lean#L77-L89",
+      "span_sha256": "71f4433fb2bf5146a87ddd33abe3e815b5422028e40fe938d7b02e08e103b8f6"
+    },
+    "Formalism.MainNotions.LinkDIV": {
+      "file": "src/Formalism/SharpRestriction/GlobalTheoremInputs.lean",
+      "lines": [
+        91,
+        92
+      ],
+      "blob": "ba31f5120ed089d48968754ae577427912d467c5",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalTheoremInputs.lean#L91-L92",
+      "span_sha256": "a983ffc7278ecd72b03a38442684646e9ba5c0a2d3e009bab9dcc49a570235bb"
+    },
+    "Formalism.MainNotions.LinkDIVt": {
+      "file": "src/Formalism/SharpRestriction/GlobalTheoremInputs.lean",
+      "lines": [
+        94,
+        95
+      ],
+      "blob": "ba31f5120ed089d48968754ae577427912d467c5",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalTheoremInputs.lean#L94-L95",
+      "span_sha256": "5a9673104200a6eee95645ec83764e5327b1e5b452822055761cb35a715b7f71"
+    },
+    "Formalism.MainNotions.ChainTied": {
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean",
+      "lines": [
+        97,
+        114
+      ],
+      "blob": "00acf811793877fe42d18c0d69f2d5833f75bf94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TieGlobal.lean#L97-L114",
+      "span_sha256": "a74d7294d763e859dcbd26a63643129d9b9d033f78ceec3960c83d757e689297"
+    },
+    "riemannHypothesis": {
+      "file": "src/Main.lean",
+      "lines": [
+        4,
+        4
+      ],
+      "blob": "dbd5db70bc11b35f18fa5751216ab335321e7bfc",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Main.lean#L4-L4",
+      "span_sha256": "0cb57294289cc553aaf3e8145a760bd183c2ea66d3093e064234173d668f7e7c"
+    },
+    "rhOfAll": {
+      "file": "src/Supplements/Kernels/MainTheorems.lean",
+      "lines": [
+        9,
+        9
+      ],
+      "blob": "6a542d7ce969a791fd12ce575f587e6bc29044bf",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L9-L9",
+      "span_sha256": "e42ac3554aacf0f7681a9d000ad2c6c153d4c34c6a25ecdfccfec27ddd5fd188"
+    },
+    "allChi": {
+      "file": "src/Supplements/Kernels/MainTheorems.lean",
+      "lines": [
+        7,
+        7
+      ],
+      "blob": "6a542d7ce969a791fd12ce575f587e6bc29044bf",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Supplements/Kernels/MainTheorems.lean#L7-L7",
+      "span_sha256": "fc0e6e8442418bf7f87338efb0086dcf7c5f9861d2e13688ded7079576ce881e"
+    },
+    "UpperTheory.FinalTheorems.everyCharacter": {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "lines": [
+        10,
+        11
+      ],
+      "blob": "ee340012ab19713a8acfecf8adc6a331cbc2f1a4",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L10-L11",
+      "span_sha256": "5e36041a09856f9bc5a8acbf90602d4d340b444526fb7e2fabb2540345fb367d"
+    },
+    "UpperTheory.FinalTheorems.everyCharacter_of_row": {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean",
+      "lines": [
+        7,
+        8
+      ],
+      "blob": "ee340012ab19713a8acfecf8adc6a331cbc2f1a4",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/MainConclusion.lean#L7-L8",
+      "span_sha256": "f2408bbb1b31e694081e47f7bd05e495beab3f6cc5eaf862c60462edbcbbd998"
+    },
+    "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean",
+      "lines": [
+        810,
+        813
+      ],
+      "blob": "a13ba1f8c38d4dbf2ddd809fbf9610a007936c24",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/EveryCharacterOfLiteratureOfVWin.lean#L810-L813",
+      "span_sha256": "11a91a9bc545921e425157a88ee6a4de0d797bab57b9a5a0e5f304267129ec40"
+    },
+    "UpperTheory.Lit.every_character_of_theta_integrals_local_matching": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "lines": [
+        69,
+        73
+      ],
+      "blob": "42abe20ee235820aaa924dbabce5e1d2c2540380",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L69-L73",
+      "span_sha256": "de1c66273e0f12a83f51729bc7c08adf5efd7b3debc03f85d1b540c2ee2e609e"
+    },
+    "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean",
+      "lines": [
+        44,
+        68
+      ],
+      "blob": "42abe20ee235820aaa924dbabce5e1d2c2540380",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SiegelEisensteinSecondTermHypotheses.lean#L44-L68",
+      "span_sha256": "4d2c7987e68a6b349ccf2cfe34254885a27616c2158682d062e8cc3e0f53fbb5"
+    },
+    "UpperTheory.Top.every_character_of_green_v_win": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean",
+      "lines": [
+        16,
+        18
+      ],
+      "blob": "c51cb6b5bd4bf2944ace89e00a2990da16bd519a",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean#L16-L18",
+      "span_sha256": "a7daa43c9fe011cd90e872addaefb70e15876081f865ac6721d13aace84d7257"
+    },
+    "UpperTheory.Top.zero_free_all_of_green_v_win": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean",
+      "lines": [
+        12,
+        15
+      ],
+      "blob": "c51cb6b5bd4bf2944ace89e00a2990da16bd519a",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopPlug.lean#L12-L15",
+      "span_sha256": "cc7200f7f725d2030ab467c88d5756dff12d54658552ac6b801ef2824ef8a1e8"
+    },
+    "UpperTheory.Top.zeroFreeAll_of_topG": {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+      "lines": [
+        26,
+        34
+      ],
+      "blob": "54d1b4b84e8c4b97c98379f0bf1bd6bf2f3b2da1",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean#L26-L34",
+      "span_sha256": "28ddc2e4c85af3ac488a4f4d13c5c3b8426c21078ae765b04586f48adf3a2b06"
+    },
+    "UpperTheory.Top.TopG": {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean",
+      "lines": [
+        12,
+        14
+      ],
+      "blob": "54d1b4b84e8c4b97c98379f0bf1bd6bf2f3b2da1",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ZeroFreeAllOfTopG.lean#L12-L14",
+      "span_sha256": "86e3973e91e972d7bf51a2e7350fdedfad471767df9d4e4bfa239ae0945075eb"
+    },
+    "GlobalTheory.Fc.forall_goal_of_shape_of_hyps": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ShapeOf.lean",
+      "lines": [
+        31,
+        32
+      ],
+      "blob": "236d0eadd60b292bd0a832114f8c4a6253131250",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ShapeOf.lean#L31-L32",
+      "span_sha256": "adb0b3d0b5faa851039b54db4c9122e0f78de2f0e3fa23321d9d30f68b3f52e4"
+    },
+    "GlobalTheory.Fc.goal_of_shape_of_hyps": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ShapeOf.lean",
+      "lines": [
+        24,
+        30
+      ],
+      "blob": "236d0eadd60b292bd0a832114f8c4a6253131250",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ShapeOf.lean#L24-L30",
+      "span_sha256": "1d776146c61142226f7bb6f2f12912ace04141bd996987001208da8a40a6147c"
+    },
+    "UpperTheory.Top.shape_closed_link_n_of_green": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean",
+      "lines": [
+        33,
+        55
+      ],
+      "blob": "3f791ca182db235c4a8ff582d3f038019320d5cd",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/TopShape.lean#L33-L55",
+      "span_sha256": "cc9cdcb55bbc012b0c47feb56cc167d1752f2c404c390129362ee9f5a6853c2f"
+    },
+    "UpperTheory.Top.topDesWin": {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean",
+      "lines": [
+        11,
+        31
+      ],
+      "blob": "94820ef32775f43f41c61da2b892a121d0549b86",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/DesWin.lean#L11-L31",
+      "span_sha256": "be7ff058ed24a269b9fe2a8db69bef11fb5c733c07be1d034df7e7ed67bcd0c2"
+    },
+    "GlobalTheory.Top.wire_sel_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/WireSel.lean",
+      "lines": [
+        20,
+        50
+      ],
+      "blob": "2ee44cefb96bcaa4fc3bb8bf3e82f17ff3773f8e",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/WireSel.lean#L20-L50",
+      "span_sha256": "c5e5545c88892682ebfb781c2de48db80fb359e2e3999542275759bfbbac425e"
+    },
+    "Formalism.L2.Top4Wire2.wire4F_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Wire4F.lean",
+      "lines": [
+        26,
+        97
+      ],
+      "blob": "4c6a6c9aad66a5ee0f891a61eeaccd6e2102e469",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/Wire4F.lean#L26-L97",
+      "span_sha256": "fa0b6f98307265f0787f822135aaf2c542f73fbaad10d530147e3b2f8ed4c786"
+    },
+    "Formalism.L2.RowDataTransport.ptK_of_real_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PtKOfReal.lean",
+      "lines": [
+        46,
+        73
+      ],
+      "blob": "5d066abf4739477ad6edb478b5451e5742a8e228",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PtKOfReal.lean#L46-L73",
+      "span_sha256": "00c2714533893cd0d26e5127cdd36c57eebcf44f50e4119f78fcbda3d59c641a"
+    },
+    "Formalism.L2.RowDataTransport.InpAtAlt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PtKOfReal.lean",
+      "lines": [
+        26,
+        45
+      ],
+      "blob": "5d066abf4739477ad6edb478b5451e5742a8e228",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PtKOfReal.lean#L26-L45",
+      "span_sha256": "d26f9b6d2aacf1e9b7c6cfcf0f710b89f25f7f25d40af1d269cc4785f0a237de"
+    },
+    "Formalism.L2.RowDataTransport.inpAt_of_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/InpAtOf.lean",
+      "lines": [
+        17,
+        56
+      ],
+      "blob": "409c1c538dbd31ca9cd8ed0aa0b604c16aac0fdc",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/InpAtOf.lean#L17-L56",
+      "span_sha256": "a46b4711de68a386f6b45d30d1128838a7ea7305fd1d2b6536880e687de070b3"
+    },
+    "Formalism.L2.DIV.closed_linkDIVt_of_closed_bridge_kernel": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean",
+      "lines": [
+        197,
+        205
+      ],
+      "blob": "71b97c08ecfdcb6ceb1a90ddefbb43c98d40d1f3",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean#L197-L205",
+      "span_sha256": "0dfb846e788c5c0353d344142f05802793244fc6824b8f15ae778a534a8a7341"
+    },
+    "Formalism.L2.DIV.linkDIVt_of_bridge_kernel": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean",
+      "lines": [
+        193,
+        196
+      ],
+      "blob": "71b97c08ecfdcb6ceb1a90ddefbb43c98d40d1f3",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean#L193-L196",
+      "span_sha256": "57bfcf90217e2c29f8f7aff5e8475b6abcabf3757fe47414bade4a93e9c2ce8d"
+    },
+    "Formalism.L2.DIV.pkg_of_rowsK_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean",
+      "lines": [
+        113,
+        161
+      ],
+      "blob": "71b97c08ecfdcb6ceb1a90ddefbb43c98d40d1f3",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/DIVRecBridgeSel.lean#L113-L161",
+      "span_sha256": "285abbbf0235c3aa96d838d4ccc9cc4154279ea1b49c56d62910752f8d022d2a"
+    },
+    "Formalism.L2.DIV.linkDIVt_of_rowsT": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridgeTied.lean",
+      "lines": [
+        200,
+        203
+      ],
+      "blob": "008d3f4dffea0a919e19a0606435308eb97ad6c1",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridgeTied.lean#L200-L203",
+      "span_sha256": "1ddd90341a784874ef423bcaf5abc98193c9cb3277fff73d3ecd21c01ff5d348"
+    },
+    "Formalism.L2.DIV.DivisionPackageColumns.ofTied": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridgeSel.lean",
+      "lines": [
+        63,
+        89
+      ],
+      "blob": "2ee9576511e6bec02f0a43067c58dbe473210f82",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridgeSel.lean#L63-L89",
+      "span_sha256": "582658d729ae42950edb6e7817f08d90fc857cf9e715910c642d1d1970e89478"
+    },
+    "Formalism.L2.DIV.linkDIVt_of_rowsF": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        656,
+        695
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L656-L695",
+      "span_sha256": "20d818d679e4eb1684c88ac5e6298078f97918602573f49642fcbc8a5ee1c268"
+    },
+    "Formalism.L2.DIV.DivisionPackageFace.wordFacts": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        633,
+        641
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L633-L641",
+      "span_sha256": "908f0d52be29cc34822a96fa6f5468f2ef69e5a0ff8127c895c4c0f6ea07bf8d"
+    },
+    "Formalism.L2.DIV.WordFacts.mono": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        477,
+        504
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L477-L504",
+      "span_sha256": "065a7278ccf6116bab2681dd40e988feb8243f41813e85439453051e97764298"
+    },
+    "Formalism.L2.DIV.linkDIV_at_words": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        327,
+        339
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L327-L339",
+      "span_sha256": "579af3eaf36a115b98bfbdbce6d9483a04f5cde115e7d6ecc0eb6ac6e31c14e6"
+    },
+    "Formalism.L2.DIV.slope_bound_of_word_facts": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        320,
+        325
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L320-L325",
+      "span_sha256": "fa54620aaeeabcc32977dd0d24946e38534bf26187d0825a6463ae57679f5f65"
+    },
+    "Formalism.L2.DIV.WordFacts": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        128,
+        133
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L128-L133",
+      "span_sha256": "7e43fd6b0c5fde6773deeb78f7a2c3e93a25b0eba069a4e379fbe5c33237e247"
+    },
+    "Formalism.L2.DIV.wordFacts_of": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        135,
+        153
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L135-L153",
+      "span_sha256": "749e35bd3da21ac59fe57cd05086c57bb276eab6565d6180723df6d155b1b9d1"
+    },
+    "Formalism.L2.DIV.wordFacts_of_face": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        204,
+        225
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L204-L225",
+      "span_sha256": "4863357a21320b53a663db7a1f35d2c444f48d448f225dd9fabf95e460f6269e"
+    },
+    "Formalism.L2.DIV.wordFacts_of_clauses": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        179,
+        202
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L179-L202",
+      "span_sha256": "e15a501e56adcd7cfb340eec37f1d2a3ef9d1420668c474c9cded579d5b59049"
+    },
+    "Formalism.L2.DIV.htMap_le_of_bound": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        161,
+        171
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L161-L171",
+      "span_sha256": "ed63037d77570e500e9930cab65594e115a01503adc531864d7587618705fe2e"
+    },
+    "Formalism.L2.DIV.hTie_of": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        341,
+        345
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L341-L345",
+      "span_sha256": "a84d5a8bb637fc15d76afc159527405ba7c856e81a388a1b6a321c5bcbf8f065"
+    },
+    "Formalism.L2.DIV.linkDIV_L2R_face": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/LinkDIVL2R3Col.lean",
+      "lines": [
+        19,
+        24
+      ],
+      "blob": "763b3d427562930dad6d5195d02bd58e9996d834",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/LinkDIVL2R3Col.lean#L19-L24",
+      "span_sha256": "a0bf5bcbc5808299fa3b3cdef64297f7ad96b751442a326c9dd406ace6745ec7"
+    },
+    "Formalism.L2.DIV.DivInputs0R": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+      "lines": [
+        26,
+        103
+      ],
+      "blob": "a61b39dd907ac9c5a935742838dc57b349ed0bbd",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean#L26-L103",
+      "span_sha256": "9010b3ec2a2cda2f12806860b5a5121867ef01d647209fda5b37228b7b1f672a"
+    },
+    "Formalism.L2.DIV.DivInputsR": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+      "lines": [
+        105,
+        109
+      ],
+      "blob": "a61b39dd907ac9c5a935742838dc57b349ed0bbd",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean#L105-L109",
+      "span_sha256": "b9316f082ee04f350b17a1708fa8d997b3cb2cbedb50cc70766f824f16f7ea4e"
+    },
+    "Formalism.L2.DIV.DivClausesR": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+      "lines": [
+        111,
+        121
+      ],
+      "blob": "a61b39dd907ac9c5a935742838dc57b349ed0bbd",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean#L111-L121",
+      "span_sha256": "4bb602addff48ca86516cd6c60f501ec284da5e07b41b543535e4832383b7a75"
+    },
+    "Formalism.L2.DIV.divClausesR_of": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+      "lines": [
+        184,
+        247
+      ],
+      "blob": "a61b39dd907ac9c5a935742838dc57b349ed0bbd",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean#L184-L247",
+      "span_sha256": "6831332f545f0e16d55cece332d6073a2d95fa2a22b136c5a9ba45e03a668cbc"
+    },
+    "Formalism.L2.DIV.height_chain_atR": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean",
+      "lines": [
+        123,
+        182
+      ],
+      "blob": "a61b39dd907ac9c5a935742838dc57b349ed0bbd",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEight.lean#L123-L182",
+      "span_sha256": "1617eedd28f3f7304b279986b6a739e71d2bf1943ada0143f33c0954850077f6"
+    },
+    "Formalism.L2.DIV.DivisionInputsWithoutNorm.ofRows": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEightAlt.lean",
+      "lines": [
+        37,
+        78
+      ],
+      "blob": "c4befccf190b1a8bf7a95a197e44ebaf803650ed",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/ConstantGeTwentyEightAlt.lean#L37-L78",
+      "span_sha256": "906fb79ad8f1872af10df04ff5737e5d8832577fae71f3c3420eb7cf97581619"
+    },
+    "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/TwistedPlaceEtaSumLeExtended.lean",
+      "lines": [
+        247,
+        286
+      ],
+      "blob": "883dc8beaa7799998e4a5f256a90c42f572ab52b",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/TwistedPlaceEtaSumLeExtended.lean#L247-L286",
+      "span_sha256": "234b2889c0ac7267fcacba9d09bf6aeca9722482eee785c6ae6cdf7fdd1a53b7"
+    },
+    "Formalism.L2.DIV.DivisionInputsWithoutNorm.toDef": {
+      "file": "src/Formalism/LocalToGlobal/Divisibility/TwistedPlaceEtaSumLeExtended.lean",
+      "lines": [
+        299,
+        302
+      ],
+      "blob": "883dc8beaa7799998e4a5f256a90c42f572ab52b",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/TwistedPlaceEtaSumLeExtended.lean#L299-L302",
+      "span_sha256": "a91a0cb7b333ef95d7cd753e6774a08e1bb085ee4c5c0a804d6e5f2ccb456aa3"
+    },
+    "Formalism.BasicNotions.DV.hExpl6": {
+      "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+      "lines": [
+        25,
+        27
+      ],
+      "blob": "0707e4d096763bfe3d58fae153dc5f0e5475c604",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean#L25-L27",
+      "span_sha256": "663beb1e72a8403c13562f4981b855623b479ee8d4a259ec6237587a17532828"
+    },
+    "Formalism.BasicNotions.DV.Lprime": {
+      "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+      "lines": [
+        13,
+        14
+      ],
+      "blob": "0707e4d096763bfe3d58fae153dc5f0e5475c604",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean#L13-L14",
+      "span_sha256": "4e2e737dca4d9ac7fcc025c11b8166ec1dd8c1c1e39a1bae7864e362f13c0825"
+    },
+    "Formalism.BasicNotions.DV.L6lo": {
+      "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+      "lines": [
+        16,
+        18
+      ],
+      "blob": "0707e4d096763bfe3d58fae153dc5f0e5475c604",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean#L16-L18",
+      "span_sha256": "a96491c15c80907477bf38bd6282c4f79ce8a64eddcba7f49af94d096056ed4b"
+    },
+    "Formalism.BasicNotions.DV.kernelPlaceMeanBound": {
+      "file": "src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean",
+      "lines": [
+        20,
+        23
+      ],
+      "blob": "0707e4d096763bfe3d58fae153dc5f0e5475c604",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/KernelPlaceMeanBound.lean#L20-L23",
+      "span_sha256": "03a0586a5b3b468c60d163123c791e0dec2c68cfc9240a31884abb75eadafa5e"
+    },
+    "Formalism.BasicNotions.DV.SZbP": {
+      "file": "src/Formalism/LocalRingCardinality/DataDIVDefs.lean",
+      "lines": [
+        83,
+        87
+      ],
+      "blob": "2c421632ccc4fb1510a794151d72f75e19abb14e",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/DataDIVDefs.lean#L83-L87",
+      "span_sha256": "9cfcdd26f0e301d20b1510a19946db248c8234e71fe208d68b527b213a8c23eb"
+    },
+    "Formalism.BasicNotions.DV.kerPlace": {
+      "file": "src/Formalism/LocalRingCardinality/DataDIVDefs.lean",
+      "lines": [
+        74,
+        76
+      ],
+      "blob": "2c421632ccc4fb1510a794151d72f75e19abb14e",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/DataDIVDefs.lean#L74-L76",
+      "span_sha256": "86a540356aaf233a8b94e9c650466c6243d5363b79cb0bc74ee8fa12bfac2292"
+    },
+    "Formalism.BasicNotions.DV.meanE": {
+      "file": "src/Formalism/LocalRingCardinality/DataDIVDefs.lean",
+      "lines": [
+        56,
+        57
+      ],
+      "blob": "2c421632ccc4fb1510a794151d72f75e19abb14e",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/DataDIVDefs.lean#L56-L57",
+      "span_sha256": "f9345a0cda36cbcaf8ebdc0608f41684a4088f34d9d989cd8333c346e0ebcd92"
+    },
+    "GlobalTheory.EX.OB.setDiv": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+      "lines": [
+        25,
+        31
+      ],
+      "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L25-L31",
+      "span_sha256": "ffca4f03bbc117d2b6eb3ced2db075290739fd186b12a4fba82620d9558a32e3"
+    },
+    "GlobalTheory.EX.OB.divTr": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+      "lines": [
+        218,
+        218
+      ],
+      "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L218-L218",
+      "span_sha256": "4479e234bc42c26b62a7872fdf68967f52fc511b018d5385615388c0786fb118"
+    },
+    "GlobalTheory.EX.OB.LedPart.ht": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+      "lines": [
+        379,
+        379
+      ],
+      "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L379-L379",
+      "span_sha256": "2c17ad3d629aa9b13834974bfa05e817e6b859e718fead20466fc4a490943ff6"
+    },
+    "GlobalTheory.EX.OB.LedPart.pt": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+      "lines": [
+        381,
+        401
+      ],
+      "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L381-L401",
+      "span_sha256": "64f83c7b50bee0bf2de7ea131aa2c242432240eb5d70574c242e36eb92c2ed74"
+    },
+    "GlobalTheory.EX.OB.nPrime": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean",
+      "lines": [
+        372,
+        373
+      ],
+      "blob": "c68508dee7da78bbe8ba8aec3d57342997468574",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/GlobalTwisting/SetUnipotentTranslate.lean#L372-L373",
+      "span_sha256": "ab41a5933499315ef22835e4d4641dcd8b79068ee3d861f528fe1998dbe98ac0"
+    },
+    "GlobalTheory.Mem.Top.Bl.anyGeometry": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean",
+      "lines": [
+        19,
+        19
+      ],
+      "blob": "c5fd1ea624b8f2b29dc0f84e3261431f0e679c5c",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean#L19-L19",
+      "span_sha256": "0c0519e56e16b71c708b64baf8e1960108982ea9470ed20936c87eae71befd47"
+    },
+    "GlobalTheory.Mem.Top.Bl.LamAre": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean",
+      "lines": [
+        33,
+        38
+      ],
+      "blob": "c5fd1ea624b8f2b29dc0f84e3261431f0e679c5c",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/OverIx.lean#L33-L38",
+      "span_sha256": "411e038da1878bf0646701ffa80e4e745414d6091cb19dec68e7b81c096a4452"
+    },
+    "GlobalTheory.Mem.Top.Bl.GeoCl": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+      "lines": [
+        21,
+        24
+      ],
+      "blob": "7cfb8527d7a0d9460a1bb6f879bdc9eb0d24deb4",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean#L21-L24",
+      "span_sha256": "df21afdf23efc2c15c999cbab72b1b6d9f043bb4d3475d9254485221529f3aab"
+    },
+    "GlobalTheory.Mem.Top.Bl.geoCl": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean",
+      "lines": [
+        26,
+        26
+      ],
+      "blob": "7cfb8527d7a0d9460a1bb6f879bdc9eb0d24deb4",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/NotGeoClFalse.lean#L26-L26",
+      "span_sha256": "93d25eaaf748d2edf6bad549847602cf239834c0192aa860c5e2d1537e9e3005"
+    },
+    "GlobalTheory.Mem.Top.Bl.SExt.none": {
+      "file": "src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ThetaChr.lean",
+      "lines": [
+        22,
+        22
+      ],
+      "blob": "1ee88f700e811dc8629270caaf6a098965498f22",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/AutomorphicMembership/ThetaChr.lean#L22-L22",
+      "span_sha256": "759ef7bb9e41ae93e47f10175f3b34b45b573dc9f4ae9ecfc7fa55482329f6a6"
+    },
+    "GlobalTheory.Mem.Top.DivRec.x0": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "lines": [
+        57,
+        121
+      ],
+      "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L57-L121",
+      "span_sha256": "5c56501681147a1f8cc86c995255884da892ee31b765d2b39e4ffabe04850d64"
+    },
+    "GlobalTheory.Mem.Top.DivRec.geoOver_stages": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "lines": [
+        155,
+        166
+      ],
+      "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L155-L166",
+      "span_sha256": "bdd29ef4b7f4bae57639c1ac8b41e28e183ed5b49dbea9943cdee0bf9e10f216"
+    },
+    "GlobalTheory.Mem.Top.DivRec.exists_divT": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "lines": [
+        178,
+        192
+      ],
+      "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L178-L192",
+      "span_sha256": "a5ebef5b46adfcb2025b6c066a0f4f3d9dfbb4ba6f54cf1d432d4db64d5fc9e7"
+    },
+    "GlobalTheory.Mem.Top.DivRec.divEx_prov": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "lines": [
+        204,
+        209
+      ],
+      "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L204-L209",
+      "span_sha256": "8dbf27b0f11a4cd212c889a95732d706e830071f259eb13a6f62141160b549e4"
+    },
+    "GlobalTheory.Mem.Top.DivRec.lamAre_of_eq": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean",
+      "lines": [
+        51,
+        55
+      ],
+      "blob": "19abdefe9fb382f11d1f9fd3f9e62ad595ff8d05",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/TupPinsOfMuIsW.lean#L51-L55",
+      "span_sha256": "ac3946af9af5b805c9d9b2e29d3ac33621fe4b0e28c57e8cf654c6c1dd20a02b"
+    },
+    "Formalism.L2.Geo.geoDegenerate": {
+      "file": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+      "lines": [
+        241,
+        306
+      ],
+      "blob": "297e0d3b87abc3aa8ef86f8a9e39b108db2ac26d",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean#L241-L306",
+      "span_sha256": "39f7210bbdc0a0dcdb5188164ce63e9f47f849a66386f046b5a0971b6a44a777"
+    },
+    "Formalism.L2.Geo.divXFl": {
+      "file": "src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean",
+      "lines": [
+        829,
+        861
+      ],
+      "blob": "297e0d3b87abc3aa8ef86f8a9e39b108db2ac26d",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/LatticeGeometry/Inhabited.lean#L829-L861",
+      "span_sha256": "2742468b29a4d7b8771f47ce93b76ea2c4d6389e2ecb2d7288a1a985256efcfe"
+    },
+    "Formalism.BasicNotions.D7.BuRational": {
+      "file": "src/Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean",
+      "lines": [
+        364,
+        365
+      ],
+      "blob": "6ab57a7f313a9f8c351005051933a60a22a0da08",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalRingCardinality/RhoDetPrimeEqMuTildeMulChiPow.lean#L364-L365",
+      "span_sha256": "086bf3d52fb6cab238b876d05c28bb346ef17a7dbde930b34484767a6431e051"
+    },
+    "Formalism.HN.htMap": {
+      "file": "src/Formalism/HarderNarasimhan/StatementPl.lean",
+      "lines": [
+        60,
+        62
+      ],
+      "blob": "0ef994d7e7998e4b46dfce96b8ccd24bebe4bda8",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HarderNarasimhan/StatementPl.lean#L60-L62",
+      "span_sha256": "a08cd270abb1d8ff491fee48ce142cc44d7bcdf9ff0a5414aadd8e470aca5f1f"
+    },
+    "UpperTheory.Lit.everyE₂": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/EveryCharacterE.lean",
+      "lines": [
+        67,
+        71
+      ],
+      "blob": "01e60174b728fc6b473a308c5bf5dbffbe017afe",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/FockModels/EveryCharacterE.lean#L67-L71",
+      "span_sha256": "74094174ce90b63e44d7413f482f4bfff14f14fed1511b7fa2347c3d22edf680"
+    },
+    "UpperTheory.Top.plugAll": {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/EveryCharacter.lean",
+      "lines": [
+        16,
+        18
+      ],
+      "blob": "6ac769568b67f85f33565ba3e1eef7b91f53c55f",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/EveryCharacter.lean#L16-L18",
+      "span_sha256": "24bf718b3bd786c99c6c33f9b6b2f5296e24b7e3c55a6f5ce64aeeea0e85885b"
+    },
+    "UpperTheory.Top.shapeWin": {
+      "file": "src/Development/AutomorphicArithmetic/CharacterBoxes/ShapeWin.lean",
+      "lines": [
+        27,
+        49
+      ],
+      "blob": "884e55f808de32034259a8bb2d74043e2e933430",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/CharacterBoxes/ShapeWin.lean#L27-L49",
+      "span_sha256": "f5b6b6340216642ae676ab2cfd12fe602645e898404a50601e0d66b264137f9f"
+    },
+    "GlobalTheory.Fc.RL.DefSide.definiteSideCondition_of_nprimeDef_of_nuFull": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PointEvaluationSide.lean",
+      "lines": [
+        49,
+        64
+      ],
+      "blob": "abfe66d2010d25f262d2680e1c558dff485631fe",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/PointEvaluationSide.lean#L49-L64",
+      "span_sha256": "f28fa682098d9f2f829421951b98ba8fc64264ed722dbdbf061182a448764c85"
+    },
+    "GlobalTheory.T.kernel_columns_from_ties_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RowsUOfColPinsStatement.lean",
+      "lines": [
+        13,
+        14
+      ],
+      "blob": "ceac5875cb2b025650990a3f8c072b4075327af1",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RowsUOfColPinsStatement.lean#L13-L14",
+      "span_sha256": "e6d25ab92a18536ce2f58a776cc12e6306a7c0de350deae28b551def3322f96f"
+    },
+    "GlobalTheory.ColRows.rowsU_of_colPins_alt": {
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RowsUOfColPins.lean",
+      "lines": [
+        17,
+        84
+      ],
+      "blob": "c1f4649a62514ee3f585165f3a1267cb3bde058d",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RowsUOfColPins.lean#L17-L84",
+      "span_sha256": "2613760861d3454cd2094946b20c3a1bf02577b3a8214e2b0fb50e978db1539d"
+    },
+    "GlobalTheory.T.memberRows_of_kernelDatum_sizes": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemberRowsOfKernelDatumSizesStatement.lean",
+      "lines": [
+        8,
+        9
+      ],
+      "blob": "9220d1fc51cd55ea126d003c62d353af9e34b420",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MemberRowsOfKernelDatumSizesStatement.lean#L8-L9",
+      "span_sha256": "db91350cab69b55719fe8f498282e65664b60c591628028aefef8ad30e740df3"
+    },
+    "GlobalTheory.T.columnsMemberRows_of_logLevel_le": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ColumnsMemberRowsOfLogLevelLeStatement.lean",
+      "lines": [
+        11,
+        12
+      ],
+      "blob": "210bf5f961cee3238e8999f28f6cfa7532654fbb",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ColumnsMemberRowsOfLogLevelLeStatement.lean#L11-L12",
+      "span_sha256": "8da19113664b2cb887586172b3d59c1c73f664b5fa5f62080bd5cc563e7065d1"
+    },
+    "GlobalTheory.ColRowsTopS.rowsBody_colFace": {
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ColumnsMemberRowsOfLogLevelLe.lean",
+      "lines": [
+        25,
+        57
+      ],
+      "blob": "db3eb3302d377cbf043347596117bbffe8bd45f1",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ColumnsMemberRowsOfLogLevelLe.lean#L25-L57",
+      "span_sha256": "0769e776d0a05162132ccbff216dbd4cd18d2f65236a21e72082c42d99d92bae"
+    },
+    "Formalism.L2.RowDataTransport.RowsU": {
+      "file": "src/Formalism/LocalToGlobal/PtKOfReal.lean",
+      "lines": [
+        141,
+        159
+      ],
+      "blob": "71efb8f1676d938b1fe05429236f0fa65e91a2a3",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/PtKOfReal.lean#L141-L159",
+      "span_sha256": "9df4d4c0e9f4bfd64fe8ef303ca8c693d4db4e3ae1eb64c2769f0d9a74758499"
+    },
+    "Formalism.HN.theoremFSharp_of": {
+      "file": "src/Formalism/HarderNarasimhan/HarderNarasimhanProofs/TheoremFSharp.lean",
+      "lines": [
+        168,
+        386
+      ],
+      "blob": "a8f8c3bf7560fbab8302f3127fcaf0f5d9eacff8",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HarderNarasimhan/HarderNarasimhanProofs/TheoremFSharp.lean#L168-L386",
+      "span_sha256": "3521eaf7a4d573f6bc21d9f1e64d9211374fb760c98b05cc961c0116bb458499"
+    }
+  },
+  "source_mentions": [
+    {
+      "source": "Formalism.L2.DIV.DivisionPackageFace.ofOpen",
+      "target": "Formalism.L2.DIV.hTie_of",
+      "spelling": "hTie_of",
+      "lines": [
+        60
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.Arith4S.arithClause_rec",
+      "target": "Formalism.L2.DIV.Arith4S.arithAt_rec",
+      "spelling": "arithAt_rec",
+      "lines": [
+        61
+      ]
+    },
+    {
+      "source": "GlobalTheory.ColRows.rowsBody_of_kerTies",
+      "target": "GlobalTheory.T.columnsMemberRows_of_logLevel_le",
+      "spelling": "columnsMemberRows_of_logLevel_le",
+      "lines": [
+        12
+      ]
+    },
+    {
+      "source": "GlobalTheory.T.frames_tilde_gamma_values_alt",
+      "target": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq_alt",
+      "spelling": "ev_ipAt_le_normAt_sq_alt",
+      "lines": [
+        14
+      ]
+    },
+    {
+      "source": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq_alt",
+      "target": "GlobalTheory.ColEvNorm.ipAt_le_of_ties",
+      "spelling": "ipAt_le_of_ties",
+      "lines": [
+        37
+      ]
+    },
+    {
+      "source": "GlobalTheory.ColEvNorm.ipAt_le_of_ties",
+      "target": "GlobalTheory.T.classSum_le_frameNorm_sq_good_part",
+      "spelling": "classSum_le_frameNorm_sq_good_part",
+      "lines": [
+        96
+      ]
+    },
+    {
+      "source": "GlobalTheory.T.classSum_le_frameNorm_sq_good_part",
+      "target": "GlobalTheory.ClassSumLevel.classSum_le_normAt_sq",
+      "spelling": "classSum_le_normAt_sq",
+      "lines": [
+        9
+      ]
+    },
+    {
+      "source": "riemannHypothesis",
+      "target": "rhOfAll",
+      "spelling": "rhOfAll",
+      "lines": [
+        4
+      ]
+    },
+    {
+      "source": "rhOfAll",
+      "target": "allChi",
+      "spelling": "allChi",
+      "lines": [
+        9
+      ]
+    },
+    {
+      "source": "allChi",
+      "target": "UpperTheory.FinalTheorems.everyCharacter",
+      "spelling": "everyCharacter",
+      "lines": [
+        7
+      ]
+    },
+    {
+      "source": "UpperTheory.FinalTheorems.everyCharacter",
+      "target": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "spelling": "everyCharacter_of_row",
+      "lines": [
+        11
+      ]
+    },
+    {
+      "source": "UpperTheory.FinalTheorems.everyCharacter_of_row",
+      "target": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "spelling": "every_character_of_literature_of_vWin",
+      "lines": [
+        8
+      ]
+    },
+    {
+      "source": "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin",
+      "target": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "spelling": "every_character_of_theta_integrals_local_matching",
+      "lines": [
+        811
+      ]
+    },
+    {
+      "source": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "target": "UpperTheory.Top.every_character_of_green_v_win",
+      "spelling": "every_character_of_green_v_win",
+      "lines": [
+        72
+      ]
+    },
+    {
+      "source": "UpperTheory.Lit.every_character_of_theta_integrals_local_matching",
+      "target": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "spelling": "nonempty_hyps_definite_side_of_closed_bound",
+      "lines": [
+        73
+      ]
+    },
+    {
+      "source": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "target": "GlobalTheory.Mem.Top.Bl.SExt.none",
+      "spelling": "SExt.none",
+      "lines": [
+        60,
+        63,
+        67
+      ]
+    },
+    {
+      "source": "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound",
+      "target": "GlobalTheory.Mem.Top.Bl.anyGeometry",
+      "spelling": "anyGeometry",
+      "lines": [
+        60,
+        63,
+        67
+      ]
+    },
+    {
+      "source": "UpperTheory.Top.every_character_of_green_v_win",
+      "target": "UpperTheory.Top.zero_free_all_of_green_v_win",
+      "spelling": "zero_free_all_of_green_v_win",
+      "lines": [
+        18
+      ]
+    },
+    {
+      "source": "UpperTheory.Top.zero_free_all_of_green_v_win",
+      "target": "UpperTheory.Top.zeroFreeAll_of_topG",
+      "spelling": "zeroFreeAll_of_topG",
+      "lines": [
+        14
+      ]
+    },
+    {
+      "source": "UpperTheory.Top.zero_free_all_of_green_v_win",
+      "target": "GlobalTheory.Fc.forall_goal_of_shape_of_hyps",
+      "spelling": "forall_goal_of_shape_of_hyps",
+      "lines": [
+        15
+      ]
+    },
+    {
+      "source": "UpperTheory.Top.zero_free_all_of_green_v_win",
+      "target": "UpperTheory.Top.shape_closed_link_n_of_green",
+      "spelling": "shape_closed_link_n_of_green",
+      "lines": [
+        15
+      ]
+    },
+    {
+      "source": "UpperTheory.Top.zeroFreeAll_of_topG",
+      "target": "Formalism.MainNotions.ChainTied",
+      "spelling": "ChainTied",
+      "lines": [
+        28
+      ]
+    },
+    {
+      "source": "GlobalTheory.Fc.forall_goal_of_shape_of_hyps",
+      "target": "GlobalTheory.Fc.goal_of_shape_of_hyps",
+      "spelling": "goal_of_shape_of_hyps",
+      "lines": [
+        32
+      ]
+    },
+    {
+      "source": "UpperTheory.Top.shape_closed_link_n_of_green",
+      "target": "Formalism.L2.DIV.closed_linkDIVt_of_closed_bridge_kernel",
+      "spelling": "closed_linkDIVt_of_closed_bridge_kernel",
+      "lines": [
+        47
+      ]
+    },
+    {
+      "source": "UpperTheory.Top.shape_closed_link_n_of_green",
+      "target": "GlobalTheory.Top.wire_sel_alt",
+      "spelling": "wire_sel_alt",
+      "lines": [
+        46
+      ]
+    },
+    {
+      "source": "UpperTheory.Top.shape_closed_link_n_of_green",
+      "target": "UpperTheory.Top.topDesWin",
+      "spelling": "topDesWin",
+      "lines": [
+        52
+      ]
+    },
+    {
+      "source": "GlobalTheory.Top.wire_sel_alt",
+      "target": "Formalism.L2.Top4Wire2.wire4F_alt",
+      "spelling": "wire4F_alt",
+      "lines": [
+        50
+      ]
+    },
+    {
+      "source": "Formalism.L2.Top4Wire2.wire4F_alt",
+      "target": "Formalism.L2.DIV.Arith4S.arithClause_rec",
+      "spelling": "arithClause_rec",
+      "lines": [
+        78
+      ]
+    },
+    {
+      "source": "Formalism.L2.Top4Wire2.wire4F_alt",
+      "target": "Formalism.L2.RowDataTransport.ptK_of_real_alt",
+      "spelling": "ptK_of_real_alt",
+      "lines": [
+        83
+      ]
+    },
+    {
+      "source": "Formalism.L2.Top4Wire2.wire4F_alt",
+      "target": "Formalism.L2.RowDataTransport.inpAt_of_alt",
+      "spelling": "inpAt_of_alt",
+      "lines": [
+        87
+      ]
+    },
+    {
+      "source": "Formalism.L2.RowDataTransport.ptK_of_real_alt",
+      "target": "Formalism.L2.DIV.pkg_of_rowsK_alt",
+      "spelling": "pkg_of_rowsK_alt",
+      "lines": [
+        68
+      ]
+    },
+    {
+      "source": "Formalism.L2.RowDataTransport.inpAt_of_alt",
+      "target": "Formalism.L2.DIV.DivisionInputsWithoutNorm.ofRows",
+      "spelling": "DivisionInputsWithoutNorm.ofRows",
+      "lines": [
+        54
+      ]
+    },
+    {
+      "source": "Formalism.L2.RowDataTransport.inpAt_of_alt",
+      "target": "Formalism.L2.DIV.DivisionInputsWithoutNorm.toDef",
+      "spelling": "toDef",
+      "lines": [
+        55
+      ]
+    },
+    {
+      "source": "Formalism.L2.RowDataTransport.inpAt_of_alt",
+      "target": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "spelling": "toDivInputs0R",
+      "lines": [
+        55
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.closed_linkDIVt_of_closed_bridge_kernel",
+      "target": "Formalism.L2.DIV.linkDIVt_of_bridge_kernel",
+      "spelling": "linkDIVt_of_bridge_kernel",
+      "lines": [
+        205
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.linkDIVt_of_bridge_kernel",
+      "target": "Formalism.L2.DIV.linkDIVt_of_rowsT",
+      "spelling": "linkDIVt_of_rowsT",
+      "lines": [
+        196
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.pkg_of_rowsK_alt",
+      "target": "Formalism.L2.DIV.DivisionPackageColumns.ofTied",
+      "spelling": "DivisionPackageColumns.ofTied",
+      "lines": [
+        156
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.linkDIVt_of_rowsT",
+      "target": "Formalism.L2.DIV.linkDIVt_of_rowsF",
+      "spelling": "linkDIVt_of_rowsF",
+      "lines": [
+        203
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.DivisionPackageColumns.ofTied",
+      "target": "Formalism.L2.DIV.DivisionPackageFace.ofOpen",
+      "spelling": "DivisionPackageFace.ofOpen",
+      "lines": [
+        85
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.linkDIVt_of_rowsF",
+      "target": "Formalism.L2.DIV.linkDIV_at_words",
+      "spelling": "linkDIV_at_words",
+      "lines": [
+        689
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.linkDIVt_of_rowsF",
+      "target": "Formalism.L2.DIV.DivisionPackageFace.wordFacts",
+      "spelling": "wordFacts",
+      "lines": [
+        690
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.DivisionPackageFace.wordFacts",
+      "target": "Formalism.L2.DIV.wordFacts_of_face",
+      "spelling": "wordFacts_of_face",
+      "lines": [
+        636
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.DivisionPackageFace.wordFacts",
+      "target": "Formalism.L2.DIV.linkDIV_L2R_face",
+      "spelling": "linkDIV_L2R_face",
+      "lines": [
+        637
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.wordFacts_of_face",
+      "target": "Formalism.L2.DIV.wordFacts_of_clauses",
+      "spelling": "wordFacts_of_clauses",
+      "lines": [
+        221
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.wordFacts_of_clauses",
+      "target": "Formalism.L2.DIV.wordFacts_of",
+      "spelling": "wordFacts_of",
+      "lines": [
+        197
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.wordFacts_of_clauses",
+      "target": "Formalism.L2.DIV.htMap_le_of_bound",
+      "spelling": "htMap_le_of_bound",
+      "lines": [
+        202
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.linkDIV_L2R_face",
+      "target": "Formalism.L2.DIV.divClausesR_of",
+      "spelling": "divClausesR_of",
+      "lines": [
+        24
+      ]
+    },
+    {
+      "source": "Formalism.L2.DIV.divClausesR_of",
+      "target": "Formalism.L2.DIV.height_chain_atR",
+      "spelling": "height_chain_atR",
+      "lines": [
+        205
+      ]
+    },
+    {
+      "source": "Formalism.BasicNotions.DV.hExpl6",
+      "target": "Formalism.BasicNotions.DV.kernelPlaceMeanBound",
+      "spelling": "kernelPlaceMeanBound",
+      "lines": [
+        26
+      ]
+    },
+    {
+      "source": "Formalism.BasicNotions.DV.hExpl6",
+      "target": "Formalism.BasicNotions.DV.L6lo",
+      "spelling": "L6lo",
+      "lines": [
+        26
+      ]
+    },
+    {
+      "source": "GlobalTheory.EX.OB.LedPart.pt",
+      "target": "GlobalTheory.EX.OB.setDiv",
+      "spelling": "setDiv",
+      "lines": [
+        382
+      ]
+    },
+    {
+      "source": "GlobalTheory.EX.OB.LedPart.pt",
+      "target": "GlobalTheory.EX.OB.divTr",
+      "spelling": "divTr",
+      "lines": [
+        396
+      ]
+    },
+    {
+      "source": "GlobalTheory.Mem.Top.DivRec.geoOver_stages",
+      "target": "Formalism.L2.Geo.divXFl",
+      "spelling": "divXFl",
+      "lines": [
+        164
+      ]
+    },
+    {
+      "source": "GlobalTheory.Mem.Top.DivRec.exists_divT",
+      "target": "GlobalTheory.Mem.Top.DivRec.geoOver_stages",
+      "spelling": "geoOver_stages",
+      "lines": [
+        184
+      ]
+    },
+    {
+      "source": "GlobalTheory.Mem.Top.DivRec.exists_divT",
+      "target": "GlobalTheory.Mem.Top.DivRec.lamAre_of_eq",
+      "spelling": "lamAre_of_eq",
+      "lines": [
+        191
+      ]
+    },
+    {
+      "source": "GlobalTheory.Mem.Top.DivRec.divEx_prov",
+      "target": "GlobalTheory.Mem.Top.DivRec.exists_divT",
+      "spelling": "exists_divT",
+      "lines": [
+        206
+      ]
+    },
+    {
+      "source": "GlobalTheory.Fc.RL.DefSide.definiteSideCondition_of_nprimeDef_of_nuFull",
+      "target": "GlobalTheory.T.kernel_columns_from_ties_alt",
+      "spelling": "kernel_columns_from_ties_alt",
+      "lines": [
+        53
+      ]
+    },
+    {
+      "source": "GlobalTheory.T.kernel_columns_from_ties_alt",
+      "target": "GlobalTheory.ColRows.rowsU_of_colPins_alt",
+      "spelling": "rowsU_of_colPins_alt",
+      "lines": [
+        14
+      ]
+    },
+    {
+      "source": "GlobalTheory.ColRows.rowsU_of_colPins_alt",
+      "target": "GlobalTheory.T.frames_tilde_gamma_values_alt",
+      "spelling": "frames_tilde_gamma_values_alt",
+      "lines": [
+        32
+      ]
+    },
+    {
+      "source": "GlobalTheory.ColRows.rowsU_of_colPins_alt",
+      "target": "GlobalTheory.T.memberRows_of_kernelDatum_sizes",
+      "spelling": "memberRows_of_kernelDatum_sizes",
+      "lines": [
+        19
+      ]
+    },
+    {
+      "source": "GlobalTheory.T.memberRows_of_kernelDatum_sizes",
+      "target": "GlobalTheory.ColRows.rowsBody_of_kerTies",
+      "spelling": "rowsBody_of_kerTies",
+      "lines": [
+        9
+      ]
+    },
+    {
+      "source": "GlobalTheory.T.columnsMemberRows_of_logLevel_le",
+      "target": "GlobalTheory.ColRowsTopS.rowsBody_colFace",
+      "spelling": "rowsBody_colFace",
+      "lines": [
+        12
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "field": "Nu_lat",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        29,
+        29
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 249,
+      "ofRows_assignment": [
+        52
+      ],
+      "explicit_reads": {
+        "shift": [
+          188
+        ],
+        "shift_slope": [
+          247
+        ]
+      }
+    },
+    {
+      "field": "sg_fin",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        31,
+        31
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 250,
+      "ofRows_assignment": [
+        53
+      ],
+      "explicit_reads": {
+        "shift": [
+          188
+        ]
+      }
+    },
+    {
+      "field": "Xc_unit",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        33,
+        33
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 251,
+      "ofRows_assignment": [
+        54
+      ],
+      "explicit_reads": {
+        "shift_slope": [
+          247
+        ]
+      }
+    },
+    {
+      "field": "a_pos",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        35,
+        35
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 252,
+      "ofRows_assignment": [
+        55
+      ],
+      "explicit_reads": {
+        "shift_slope": [
+          247
+        ]
+      }
+    },
+    {
+      "field": "X0",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        37,
+        37
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 253,
+      "ofRows_assignment": [
+        56
+      ],
+      "explicit_reads": {
+        "envelope": [
+          205
+        ]
+      }
+    },
+    {
+      "field": "base_matrix_det_unit",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        39,
+        39
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 254,
+      "ofRows_assignment": [
+        57
+      ],
+      "explicit_reads": {
+        "envelope": [
+          205
+        ]
+      }
+    },
+    {
+      "field": "ch",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        41,
+        41
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 255,
+      "ofRows_assignment": [
+        58
+      ],
+      "explicit_reads": {
+        "envelope": [
+          204,
+          205,
+          207
+        ]
+      }
+    },
+    {
+      "field": "hn",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        43,
+        43
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 256,
+      "ofRows_assignment": [
+        59
+      ],
+      "explicit_reads": {
+        "envelope": [
+          204,
+          205,
+          206,
+          207
+        ]
+      }
+    },
+    {
+      "field": "nP",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        45,
+        46
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 257,
+      "ofRows_assignment": [
+        60
+      ],
+      "explicit_reads": {
+        "envelope": [
+          205
+        ]
+      }
+    },
+    {
+      "field": "cb",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        48,
+        48
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 258,
+      "ofRows_assignment": [
+        61
+      ],
+      "explicit_reads": {
+        "envelope": [
+          204
+        ]
+      }
+    },
+    {
+      "field": "nKcb",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        50,
+        50
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 259,
+      "ofRows_assignment": [
+        62
+      ],
+      "explicit_reads": {
+        "envelope": [
+          204
+        ]
+      }
+    },
+    {
+      "field": "eig6",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        52,
+        52
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 260,
+      "ofRows_assignment": [
+        63
+      ],
+      "explicit_reads": {
+        "envelope": [
+          206
+        ]
+      }
+    },
+    {
+      "field": "eb",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        54,
+        54
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 261,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          211
+        ]
+      }
+    },
+    {
+      "field": "heb",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        56,
+        56
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 262,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          211
+        ]
+      }
+    },
+    {
+      "field": "Sy",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        58,
+        58
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 263,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "Sy_tw",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        60,
+        60
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 264,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "G0",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        62,
+        62
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 265,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "LG",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        64,
+        64
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 266,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212,
+          219,
+          221,
+          241,
+          243
+        ]
+      }
+    },
+    {
+      "field": "E3",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        66,
+        66
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 267,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212,
+          219,
+          222,
+          241,
+          243
+        ]
+      }
+    },
+    {
+      "field": "E2",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        68,
+        68
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 268,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212,
+          219,
+          222,
+          241,
+          243
+        ]
+      }
+    },
+    {
+      "field": "gy",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        70,
+        70
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 269,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "ηy",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        72,
+        72
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 270,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "bi",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        74,
+        74
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 271,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "bLG",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        76,
+        76
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 272,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "biv",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        78,
+        79
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 273,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "borderedMinorImage",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        81,
+        81
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 274,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "twisted_third_sum_le",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        83,
+        83
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 276,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "upper": [
+          212
+        ]
+      }
+    },
+    {
+      "field": "El3",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        85,
+        85
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 277,
+      "ofRows_assignment": [
+        69
+      ],
+      "explicit_reads": {
+        "upper": [
+          241
+        ]
+      }
+    },
+    {
+      "field": "L3main",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        87,
+        87
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 278,
+      "ofRows_assignment": [
+        70
+      ],
+      "explicit_reads": {
+        "upper": [
+          242
+        ]
+      }
+    },
+    {
+      "field": "errB",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        89,
+        89
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 279,
+      "ofRows_assignment": [
+        71
+      ],
+      "explicit_reads": {
+        "upper": [
+          245
+        ]
+      }
+    },
+    {
+      "field": "Q",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        91,
+        91
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 280,
+      "ofRows_assignment": [
+        72
+      ],
+      "explicit_reads": {
+        "upper": [
+          214,
+          226
+        ]
+      }
+    },
+    {
+      "field": "de0",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        93,
+        93
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 281,
+      "ofRows_assignment": [
+        73
+      ],
+      "explicit_reads": {
+        "upper": [
+          213
+        ]
+      }
+    },
+    {
+      "field": "deQ",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        95,
+        95
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 282,
+      "ofRows_assignment": [
+        74
+      ],
+      "explicit_reads": {
+        "upper": [
+          214
+        ]
+      }
+    },
+    {
+      "field": "Q1",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        97,
+        97
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 283,
+      "ofRows_assignment": [
+        75
+      ],
+      "explicit_reads": {
+        "upper": [
+          215
+        ]
+      }
+    },
+    {
+      "field": "Qb",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        99,
+        99
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 284,
+      "ofRows_assignment": [
+        76
+      ],
+      "explicit_reads": {
+        "upper": [
+          227
+        ]
+      }
+    },
+    {
+      "field": "la_le",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        101,
+        101
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 285,
+      "ofRows_assignment": [
+        77
+      ],
+      "explicit_reads": {
+        "upper": [
+          231
+        ]
+      }
+    },
+    {
+      "field": "constant_ge_twenty_eight",
+      "owner": "DivInputs0R",
+      "type_lines": [
+        103,
+        103
+      ],
+      "constructor": "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R",
+      "assignment_line": 286,
+      "ofRows_assignment": [
+        78
+      ],
+      "explicit_reads": {
+        "upper": [
+          230
+        ]
+      }
+    },
+    {
+      "field": "val2",
+      "owner": "DivInputsR",
+      "type_lines": [
+        108,
+        109
+      ],
+      "constructor": "Formalism.L2.DIV.DivisionPackageFace.wordFacts",
+      "assignment_line": 639,
+      "ofRows_assignment": [],
+      "explicit_reads": {
+        "inclusion": [
+          191
+        ]
+      }
+    }
+  ],
+  "target_text_hits": {
+    "GlobalTheory.Mem.R3.Rw.bkOf": [],
+    "GlobalTheory.Mem.R3.Rw.bkOf_spec": [],
+    "Formalism.L2.DIV.DivisionPackageFace.ofOpen": [],
+    "Formalism.L2.DIV.Arith4S.arithClause_rec": [],
+    "Formalism.L2.DIV.Arith4S.c0F": [],
+    "Formalism.L2.DIV.Arith4S.arithAt_rec": [],
+    "GlobalTheory.ColRows.rowsBody_of_kerTies": [],
+    "GlobalTheory.T.frames_tilde_gamma_values_alt": [],
+    "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq_alt": [],
+    "GlobalTheory.ColEvNorm.ipAt_le_of_ties": [],
+    "GlobalTheory.T.classSum_le_frameNorm_sq_good_part": [],
+    "GlobalTheory.ClassSumLevel.classSum_le_normAt_sq": [],
+    "Formalism.MainNotions.LinkDIV_at": [],
+    "Formalism.MainNotions.LinkDIV": [],
+    "Formalism.MainNotions.LinkDIVt": [],
+    "Formalism.MainNotions.ChainTied": [],
+    "riemannHypothesis": [
+      4
+    ],
+    "rhOfAll": [
+      9
+    ],
+    "allChi": [
+      7
+    ],
+    "UpperTheory.FinalTheorems.everyCharacter": [
+      10
+    ],
+    "UpperTheory.FinalTheorems.everyCharacter_of_row": [
+      7
+    ],
+    "UpperTheory.LiteratureTheorems.every_character_of_literature_of_vWin": [
+      810
+    ],
+    "UpperTheory.Lit.every_character_of_theta_integrals_local_matching": [
+      71
+    ],
+    "UpperTheory.Lit.nonempty_hyps_definite_side_of_closed_bound": [],
+    "UpperTheory.Top.every_character_of_green_v_win": [
+      17,
+      18
+    ],
+    "UpperTheory.Top.zero_free_all_of_green_v_win": [
+      12,
+      13,
+      14
+    ],
+    "UpperTheory.Top.zeroFreeAll_of_topG": [
+      26,
+      27,
+      28
+    ],
+    "UpperTheory.Top.TopG": [],
+    "GlobalTheory.Fc.forall_goal_of_shape_of_hyps": [],
+    "GlobalTheory.Fc.goal_of_shape_of_hyps": [],
+    "UpperTheory.Top.shape_closed_link_n_of_green": [],
+    "UpperTheory.Top.topDesWin": [],
+    "GlobalTheory.Top.wire_sel_alt": [],
+    "Formalism.L2.Top4Wire2.wire4F_alt": [],
+    "Formalism.L2.RowDataTransport.ptK_of_real_alt": [],
+    "Formalism.L2.RowDataTransport.InpAtAlt": [],
+    "Formalism.L2.RowDataTransport.inpAt_of_alt": [],
+    "Formalism.L2.DIV.closed_linkDIVt_of_closed_bridge_kernel": [],
+    "Formalism.L2.DIV.linkDIVt_of_bridge_kernel": [],
+    "Formalism.L2.DIV.pkg_of_rowsK_alt": [],
+    "Formalism.L2.DIV.linkDIVt_of_rowsT": [],
+    "Formalism.L2.DIV.DivisionPackageColumns.ofTied": [],
+    "Formalism.L2.DIV.linkDIVt_of_rowsF": [],
+    "Formalism.L2.DIV.DivisionPackageFace.wordFacts": [],
+    "Formalism.L2.DIV.WordFacts.mono": [],
+    "Formalism.L2.DIV.linkDIV_at_words": [],
+    "Formalism.L2.DIV.slope_bound_of_word_facts": [],
+    "Formalism.L2.DIV.WordFacts": [],
+    "Formalism.L2.DIV.wordFacts_of": [],
+    "Formalism.L2.DIV.wordFacts_of_face": [],
+    "Formalism.L2.DIV.wordFacts_of_clauses": [],
+    "Formalism.L2.DIV.htMap_le_of_bound": [],
+    "Formalism.L2.DIV.hTie_of": [],
+    "Formalism.L2.DIV.linkDIV_L2R_face": [],
+    "Formalism.L2.DIV.DivInputs0R": [],
+    "Formalism.L2.DIV.DivInputsR": [],
+    "Formalism.L2.DIV.DivClausesR": [],
+    "Formalism.L2.DIV.divClausesR_of": [],
+    "Formalism.L2.DIV.height_chain_atR": [],
+    "Formalism.L2.DIV.DivisionInputsWithoutNorm.ofRows": [],
+    "Formalism.L2.DIV.DivInputsDef3.toDivInputs0R": [],
+    "Formalism.L2.DIV.DivisionInputsWithoutNorm.toDef": [],
+    "Formalism.BasicNotions.DV.hExpl6": [],
+    "Formalism.BasicNotions.DV.Lprime": [],
+    "Formalism.BasicNotions.DV.L6lo": [],
+    "Formalism.BasicNotions.DV.kernelPlaceMeanBound": [],
+    "Formalism.BasicNotions.DV.SZbP": [],
+    "Formalism.BasicNotions.DV.kerPlace": [],
+    "Formalism.BasicNotions.DV.meanE": [],
+    "GlobalTheory.EX.OB.setDiv": [],
+    "GlobalTheory.EX.OB.divTr": [],
+    "GlobalTheory.EX.OB.LedPart.ht": [],
+    "GlobalTheory.EX.OB.LedPart.pt": [],
+    "GlobalTheory.EX.OB.nPrime": [],
+    "GlobalTheory.Mem.Top.Bl.anyGeometry": [],
+    "GlobalTheory.Mem.Top.Bl.LamAre": [],
+    "GlobalTheory.Mem.Top.Bl.GeoCl": [],
+    "GlobalTheory.Mem.Top.Bl.geoCl": [],
+    "GlobalTheory.Mem.Top.Bl.SExt.none": [],
+    "GlobalTheory.Mem.Top.DivRec.x0": [],
+    "GlobalTheory.Mem.Top.DivRec.geoOver_stages": [],
+    "GlobalTheory.Mem.Top.DivRec.exists_divT": [],
+    "GlobalTheory.Mem.Top.DivRec.divEx_prov": [],
+    "GlobalTheory.Mem.Top.DivRec.lamAre_of_eq": [],
+    "Formalism.L2.Geo.geoDegenerate": [],
+    "Formalism.L2.Geo.divXFl": [],
+    "Formalism.BasicNotions.D7.BuRational": [],
+    "Formalism.HN.htMap": [],
+    "UpperTheory.Lit.everyE₂": [
+      69
+    ],
+    "UpperTheory.Top.plugAll": [
+      17
+    ],
+    "UpperTheory.Top.shapeWin": [],
+    "GlobalTheory.Fc.RL.DefSide.definiteSideCondition_of_nprimeDef_of_nuFull": [],
+    "GlobalTheory.T.kernel_columns_from_ties_alt": [],
+    "GlobalTheory.ColRows.rowsU_of_colPins_alt": [],
+    "GlobalTheory.T.memberRows_of_kernelDatum_sizes": [],
+    "GlobalTheory.T.columnsMemberRows_of_logLevel_le": [],
+    "GlobalTheory.ColRowsTopS.rowsBody_colFace": [],
+    "Formalism.L2.RowDataTransport.RowsU": [],
+    "Formalism.HN.theoremFSharp_of": []
+  },
+  "coverage": {
+    "selected": 99,
+    "expanded": 99,
+    "files": 55,
+    "mode": "registered text spans; references selected by hand",
+    "compiled_expanded": 0,
+    "compiled_discovered": null,
+    "compiled_status": "BLOCKED_CACHE",
+    "complete_transitive_reachability": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "runs": [
+    {
+      "command": "python3 -B tools/verify.py --quick",
+      "exit": 3,
+      "wall_s": 0.071,
+      "max_rss_KiB": 23400,
+      "stdout": "PASS ledger, source navigation schema, stored Lean receipts and four negative data controls\nRH kernel replay: NOT_RUN\nPARTIAL local ledger checked; external inputs or fresh toy checks omitted\n",
+      "stdout_sha256": "7f608a3b11c70a43828685853bc5b39e4f5339daaa79dd29b9e513f33cae29f5"
+    },
+    {
+      "command": "python3 -B tools/verify.py --quick --source \"$RH_INPUTS/original.git\" --mirror \"$RH_INPUTS/mirror.git\" --lean \"$RH_LEAN\"",
+      "exit": 0,
+      "wall_s": 2.765,
+      "max_rss_KiB": 1562004,
+      "stdout": "PASS ledger, source navigation schema, stored Lean receipts and four negative data controls\nPASS source span and 38-field replay from original Git blobs (E1)\nPASS mirror subtree identity\nPASS lean -j1 controls/Calibration.lean exit 0\nPASS lean -j1 controls/Closed.lean exit 1\nPASS lean -j1 controls/ChangedHeight.lean exit 1\nPASS lean -j1 controls/BadBound.lean exit 1\nPASS lean -j1 controls/Guarded.lean exit 0\nRH kernel replay: NOT_RUN\nPASS requested checkpoint replays; scientific outcome C\n",
+      "stdout_sha256": "1c285a8f95d318492d1f3e33e4b6a2022e6e29460e29cf64bf09c1d7337f0400"
+    }
+  ]
+}
