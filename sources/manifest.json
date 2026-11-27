@@ -576,5 +576,15 @@
       "title": "H-rat vs the Lean code",
       "updated": "2026-11-24T18:04:56Z"
     }
-  ]
+  ],
+  "P1_edition_reconciliation": {
+    "date": "2026-11-27",
+    "relationship": "Maintainer identifies N17 and N18 as editions of the same paper and N18 as the latest available copy.",
+    "reading_copy": "N18",
+    "matched_sha256": "28b79f1cb531d375ad5164b96bdc66d6b23abf046ae29f49e962b1560cba7763",
+    "N17_byte_comparison": "BLOCKED_SOURCE",
+    "historical_version_numbers": "Unassigned",
+    "index": "https://philpapers.org/versions/NIEIOT-2",
+    "search": "107 PDF candidates searched, only N18 matched. Historical version downloads checked returned HTTP 403."
+  }
 }
