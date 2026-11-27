@@ -1,12 +1,18 @@
 # RH height provenance
 
-A bounded audit of the height comparison in Levent Alpöge's Lean submission with Claude and its description by J. L. Nielsen and Jimmie Adriazola. At the pinned source, the point constructor installs an explicit height. The local divisor link also consumes a lattice inclusion, a nonzero-guarded map-height bound, and a separate upper estimate. We traced a point-evaluation input to a framed class-sum equality. Identifying its exact instance in the terminal proof remains open.
+A bounded audit of the height comparison in Levent Alpöge's Lean submission with Claude and its description by J. L. Nielsen and Jimmie Adriazola. At the pinned source, the point constructor installs an explicit height. The local divisor link also consumes a lattice inclusion, a nonzero-guarded map-height bound, and a separate upper estimate. We traced a point-evaluation input to a framed class-sum equality. P1 locates the common indexed row and its word transport in the source.
 
-The archive evidence in this checkpoint is source-level. The Lean experiments check only original controls. The supplied 18-page Nielsen paper and the requested 17-page edition have different identities. Sources are attributed to their authors and retained externally. Original-code and prose licenses await maintainer approval.
+The archive evidence in P0 is source-level. The Lean experiments check only original controls. The supplied 18-page Nielsen paper and the requested 17-page edition have different identities. Sources are attributed to their authors and retained externally. Original-code and prose licenses await maintainer approval.
 
 [Report](reports/P0-report.md) · [One-page reader note](reports/P0-reader-note.md) · [38 fields and suppliers](audit/fields.tsv) · [Claim ledger](audit/claims.json) · [Source identities](sources/manifest.json) · [Review](reports/independent-review.md)
 
-## Reproduction
+## Terminal bridge (P1)
+
+For every sufficiently large indexed row under the joint frame hypotheses, the pinned formulas imply that at least one word has a nonzero pairing. The rank argument is a mathematical specialization of the source. The upper estimate still applies to every word. A local Lean experiment re-elaborated two original norm identities, the error-budget definition, two covolume-loss lemmas and five first-party controls.
+
+[P1 report and commands](reports/P1-report.md) · [Reader note](reports/P1-reader-note.md) · [Pinned source ledger](audit/p1-evidence.json) · [Term inventories](results/p1-terms.json)
+
+## P0 reproduction
 
 From this directory on Linux with Python 3.11+ and Git 2.53, run the offline ledger checks.
 

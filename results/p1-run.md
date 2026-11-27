@@ -1,0 +1,15 @@
+# P1 execution record
+
+Original pin 40e56bab026552e089d7afcfeff08d2defb9c005. The report documents the commands and required external inputs. The tool sampled 68 registered spans in 55 distinct source files. Total compiled terminal declarations inspected: zero. A fresh local stdin module was elaborated against existing compiled dependencies. Cached object provenance is inferred from their locked checkout locations and successful loading. The transitive dependencies were not independently rebuilt.
+
+The first restricted-environment probe failed to create a nested namespace inside the outer sandbox. Bubblewrap launched successfully with permission to create the isolating namespaces. It clears the environment, unshares the network and other namespaces, and exposes read-only system libraries, the toolchain and compiled dependency directories. No package installation or source compilation of dependencies occurred.
+
+| Probe | Result |
+|---|---|
+| Seven registered local declarations | Exit 0. Input hash 436b40a629a03c52c52db61d055d85240816b251c4aae392166b80e04b261735, output hash 343ebaf85a6140cca8f5ef6badecbf638f39b160a18fdcf11d5ac6bb6e4a37fb. Initial elapsed 66.40 s. Warm verification 6.10 s, 6,586,616 KiB peak RSS measured inside the namespace. |
+| A1 extended rank witness, five diagnostic runs | Exit 1 in each case. A simplification left a set union, a rewrite missed the joint image, a coercion to an unspecified set failed, rewriting a zero family under the supremum failed, and generic simp left the bottom-span rank goal. The accepted statement types the supremum as an actual submodule and uses its carrier. The final proof rewrites each map, then applies the singleton-span and bottom-rank lemmas explicitly. Elapsed 6.50, 7.22, 6.88, 7.27 and 7.25 s. Maximum observed peak RSS among those runs 6,589,308 KiB. |
+| Accepted ten-declaration extract with A1 and A2 | Exit 0. Lean 4.33.1, build 819816b2e0a3bf405af45ae5c7af2491d8f5bee6. Elapsed 7.17 s, user 6.00 s, system 1.16 s, peak RSS 6,582,524 KiB inside the namespace. Input hash 5f367edfbaeae5398de022d88fea4c9b2b7f3bed575bf96b6af5eb2acf8cd12a; output hash eae64256edcfa8249817d65ae3e6c681483ec85d5bbda2fe7c0266d9b3d7e28f. All ten inventories contain propext, Classical.choice and Quot.sound. |
+
+The initial cold run was timed outside Bubblewrap and only its elapsed time is interpreted. RSS for later runs is measured by GNU time around Lean inside the namespace. Raw output containing exact types stays external. The compact receipt records hashes and constant names. P1 checked individual declarations using their original text in a reconstructed import context. Terminal reachability, semantic necessity of references and a dependent WordFacts adapter were not tested.
+
+The final command shipped in the repository independently regenerated the registered receipt on the same machine. Exit 0, 68 spans, 10 local bodies, 7.35 s elapsed, 6.13 s user CPU, 1.19 s system CPU, 6,582,328 KiB peak RSS. The P0 source and mirror regression run returned the expected exit 3 with all registered E1 spans, 38 fields and negative data controls passing. It omitted the optional P0 Lean fixtures.
