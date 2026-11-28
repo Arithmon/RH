@@ -1,43 +1,43 @@
-# RH height provenance
+# Beyond Definitional Equality in the Alpöge–Claude Height Comparison
 
-A bounded audit of the height comparison in Levent Alpöge's Lean submission with Claude and its description by J. L. Nielsen and Jimmie Adriazola. At the pinned source, the point constructor installs an explicit height. The local divisor link also consumes a lattice inclusion, a nonzero-guarded map-height bound, and a separate upper estimate. We traced a point-evaluation input to a framed class-sum equality. P1 locates the common indexed row and its word transport in the source.
+This audit studies the height comparison in the original Alpöge–Claude Lean submission at commit `40e56bab026552e089d7afcfeff08d2defb9c005`.
 
-The archive evidence in P0 is source-level. The Lean experiments check only original controls. The supplied 18-page Nielsen paper and the requested 17-page edition have different identities. Sources are attributed to their authors and retained externally. Original-code and prose licenses await maintainer approval.
+**P2 gives a conditional rank estimate.** At each sufficiently large indexed row satisfying the stated frame hypotheses, the joint image of the full source lattices has rank greater than one fifth of the ambient dimension. At least one word therefore has a nonzero pairing. Lean checks the full-lattice specialization with the complete type of `thmF_place` as an explicit hypothesis and checks the projection from `LatGeom` to a height-free rank interface.
 
-[Report](reports/P0-report.md) · [One-page reader note](reports/P0-reader-note.md) · [38 fields and suppliers](audit/fields.tsv) · [Claim ledger](audit/claims.json) · [Source identities](sources/manifest.json) · [Review](reports/independent-review.md)
+The selected-family producer remains unresolved at `BesselId`. The source trace follows both branches of the separate `BadAt` estimate at the same base summand. The unconditional upper estimate applies at every word. The original D7 specialization and the interpretation of the stored height as an independently realized geometric quantity remain open in this audit.
 
-## Terminal bridge (P1)
+[Technical note (PDF)](reports/P2-technical-note.pdf) · [Technical note (Markdown)](reports/P2-technical-note.md) · [P2 report](reports/P2-report.md) · [Reader note](reports/P2-reader-note.md) · [Bibliography](docs/bibliography.md)
 
-For every sufficiently large indexed row under the joint frame hypotheses, the pinned formulas imply that at least one word has a nonzero pairing. The rank argument is a mathematical specialization of the source. The upper estimate still applies to every word. A local Lean experiment re-elaborated two original norm identities, the error-budget definition, two covolume-loss lemmas and five first-party controls.
+## Reproduce P2
 
-[P1 report and commands](reports/P1-report.md) · [Reader note](reports/P1-reader-note.md) · [Pinned source ledger](audit/p1-evidence.json) · [Term inventories](results/p1-terms.json)
-
-## P0 reproduction
-
-From this directory on Linux with Python 3.11+ and Git 2.53, run the offline ledger checks.
+Use Git 2.53 or later, Python 3.11 or later, and an external copy of the original source at the audit pin.
 
 ```sh
-python3 -B tools/verify.py --quick
+git clone --bare --depth=1 --revision=40e56bab026552e089d7afcfeff08d2defb9c005 \
+  https://github.com/leanprover-community/riemann-hypothesis.git original.git
 ```
 
-This returns **3 (PARTIAL)** on a valid ledger-only run. It checks stored control outputs, fixture hashes, schemas and negative data controls. It does not execute Lean. For the full checkpoint replay, obtain external bare repositories pinned as follows using Git 2.53+. Keep them outside this repository.
+Set `RH_SOURCE` to the path of that external repository, then run the checker from this repository.
 
 ```sh
-git clone --bare --depth=1 --revision=40e56bab026552e089d7afcfeff08d2defb9c005 https://github.com/leanprover-community/riemann-hypothesis.git original.git
-git clone --bare --depth=1 --filter=blob:none --revision=a6ac91a412dcbaab31801355ec5707024a71bf65 https://github.com/TomasOrtega/RH.git mirror.git
+python3 -B tools/verify_p2.py --source "$RH_SOURCE"
 ```
 
-Run the acquisition commands in an external input directory. Set `RH_INPUTS` to its absolute path and `RH_LEAN` to the preinstalled Lean 4.33.1 executable. The next command needs no network or RH build.
+The source-only mode checks pinned spans and stored receipts and returns 3 (partial). For a fresh local Lean check on Linux, set `RH_PACKAGES` to the cached libraries at all revisions in the original dependency lock and `RH_TOOLCHAIN` to the Lean 4.33.1 toolchain directory. The runner uses Bubblewrap and GNU time.
 
 ```sh
-python3 -B tools/verify.py --quick --source "$RH_INPUTS/original.git" --mirror "$RH_INPUTS/mirror.git" --lean "$RH_LEAN"
+python3 -B tools/verify_p2.py --source "$RH_SOURCE" \
+  --packages "$RH_PACKAGES" --toolchain "$RH_TOOLCHAIN"
 ```
 
-Exit 0 means all requested checkpoint replays passed, 1 is a failed or inconsistent check, 2 is a blocked prerequisite or timeout, and 3 means some replay modes were omitted. A source-only replay reports E1. None of these exit codes certifies RH or the human interpretation. The exact original types can be printed locally without redistributing the submission.
+Exit 0 means the registered local replay passed. The original compiled RH environment was unavailable for P2. The run record lists exact checks, diagnostics and resource use. [Evidence ledger](audit/p2-evidence.json) · [Term receipts](results/p2-terms.json) · [Commands and measurements](results/p2-run.md) · [Open questions](audit/p2-frontier.json)
 
-```sh
-python3 -B tools/source_scan.py "$RH_INPUTS/original.git" --show Formalism.L2.DIV.WordFacts
-python3 -B tools/source_scan.py "$RH_INPUTS/original.git" --show Formalism.L2.DIV.DivInputs0R
-```
+## Editions and prior checkpoints
 
-[Run record and measured resources](results/checkpoint.md) · [Frozen protocol](docs/protocol.md)
+The bibliography distinguishes three Nielsen inputs. N18 is the verified 18-page 25 November copy. The additional 17-page PDF supplied to the audit is N20, printed 20 November, with a different SHA-256. N17 remains the expected 17-page 25 November input, pending identification and verification in the audit environment. [Edition identities and references](docs/bibliography.md#nielsen-editions)
+
+P0 maps the height comparison and its inputs. P1 traces the selected row and derives the conditional rank estimate at source level. Their reports, frozen protocols and run records retain their checkpoint context. [P0 report](reports/P0-report.md) · [P1 report](reports/P1-report.md) · [Source manifest](sources/manifest.json)
+
+## Citation and licenses
+
+Cite the technical note and use the repository version or commit for the accompanying artifacts. First-party code is MIT and original prose and figures are CC BY 4.0. [Citation metadata](CITATION.cff) · [License scope and attribution](docs/licensing.md)
