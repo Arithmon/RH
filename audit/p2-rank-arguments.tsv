@@ -1,0 +1,23 @@
+binder	selected value or source	explanation	anchors
+K Field NumberField StarRing IsTotallyComplex	D.what₂.LL and row instances	field of the word with D.tcLL for total complexity. The representative of InfinitePlace.mk embLL equals embLL up to conjugation.	B01 B09 R10
+W AddCommGroup Module K Module O_K IsScalarTower	Module.Dual K D.div.RR.V and restricted scalars	retained target is the dual of RR.V. It is the target of D.div.Bk.	B01 B03 B09 B16
+κ Fintype DecidableEq	D.div.RR.ι	basis index on the retained dual	B01 B03
+κ₁ Fintype DecidableEq	auxiliary complement index and witnesses unpacked from MatReal_at	ambient index is κ ⊕ κ₁, not all words	B01 P06
+I Fintype	D.what₂.Word	the same word index as WordFacts	B01 H01
+V ι	(D.div.Nu u).V and (D.div.Nu u).ι	families of source spaces and their basis indices	B01 B03
+source instances	pointwise additive groups, vector spaces, integer modules, towers, Fintype and DecidableEq	from HLat on each Nu u and its instances	B01 B03 B09
+hLA	Formalism.HN.frame_linear_algebra_first	the original FrameLA1 proposition, expanded in isolated replay as a dependency	B11 P01 P04
+b' b	D.div.RR.dualB and (D.div.Nu u).b	the target uses the dual basis	B01
+B	D.div.Bk	same map in the retained block and in the lattice rank	B01 B06
+v Y Y' Ball	one MatReal_at witness at D	place-dependent matrices at that witness, not the height frames X and X'	P06 P12
+c	γ from the same witness	positive weights in the trace and diagonal estimates	P06 B08
+e η ε	2*e₀, 5*sg+3*sqrt de, 0	ramified estimates and full source lattices	B02 B07 B08
+Nt	(Nu u).L	the ordered supremum is on integral submodules, followed by field span	B01 B09 P02
+hY hY' hc	MatReal_at determinant units and positive γ	exact same bases, framing and weight family	P06 B08
+hpos	positive total source dimension	sum positivity from RamLin or positive word ranks and finite nonempty words	B07 P06
+hBall	MatReal_at retained-block identity	entries on Sum.inl, same embedding and B, no use of X metrics	P06 P12
+hF2 he0 he1 hη hF1	ramification_linear_case_holds on Bf,Vr	transports both bounds via Ball = Bf * Vr, with e≤eB≤1/4 and nonnegativity	B02 B03 B07 B08
+hcor	Nt spans over K at each word	rkK definition and basis dimension give each real-cast deficit zero. Full lattice adapter checks this over the isolated exact definition.	B06 B10 P02
+A and k	real casts of card(κ ⊕ κ₁) and card κ	ambient positivity from diagonal norm of identity if ambient vanishes. Keep k≥(1−δ)A.	B06 B19 P14
+δ sg thresholds	D.what₂.delp and x^(−CH)	LinkIRR and x>1 give δ≤exp(−1)<1/2. At the same eventual threshold x^CH≥20, CH>0.	B03 B12 B15 B17 B24
+r and nonzero witness	field rank of joint image	positive rank gives a nonzero evaluation on one word. For complex evaluation use D.BuRational with jN,jEE and injective embLL.	B09 B16

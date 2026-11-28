@@ -1,0 +1,36 @@
+open Module NumberField Finset Formalism.HN Formalism.CorankShareLayerCake.FR
+open Formalism.LFunctionChainParameters.MatrixLatticeEstimates
+namespace RHHeight.P2
+
+/-- Complete pinned statement of thmF_place, explicitly assumed by fullLattice. -/
+def PlaceLaw : Prop := ∀ @PLACE_BINDERS@, @PLACE_RESULT@
+
+/-- The geometric inputs used here, with no bound on any height. -/
+def RankGeometry @RANK_PARAMETERS@ (δ : ℝ) : Prop :=
+  (∀ i, IsUnit (Y i).det) ∧ IsUnit Y'.det ∧
+  (∀ i, Submodule.span K (N i : Set (V i)) = ⊤) ∧
+  (0 < ∑ i, Fintype.card (ι i)) ∧
+  (1-δ)*(Fintype.card (κ ⊕ κ₁) : ℝ) ≤ (Fintype.card κ : ℝ) ∧
+  @BLOCK@
+
+theorem projectGeometry @JOINT_PARAMETERS@
+    (joint : LatGeom b' X' cc b X N B h v Y Y' Ball δ) :
+    RankGeometry b' b N B v Y Y' Ball δ := by
+  obtain ⟨_, _, hy, hy', _, _, _, hfull, hpos, _, _, _, _, hkeep, hblock⟩ := joint
+  exact ⟨hy, hy', hfull, hpos, hkeep, hblock⟩
+
+theorem fullLattice (thmF_place : PlaceLaw) @DATA@
+    (δ : ℝ) (N : ∀ i, Submodule (𝓞 K) (V i))
+    (geo : RankGeometry b' b N B v Y Y' Ball δ)
+    (hc : ∀ i, 0 < c i) @TRACE_ARGUMENTS@ :
+    (Fintype.card κ : ℝ) - rkK (⨆ i, (N i).map ((B i).restrictScalars (𝓞 K))) ≤
+      (η + 4*Real.sqrt e)*(Fintype.card (κ ⊕ κ₁) : ℝ) := by
+  obtain ⟨hy, hy', hfull, hpos, _, block⟩ := geo
+  have rank_eq (i : I) : rkK (N i) = Fintype.card (ι i) := by
+    rw [rkK, hfull i, finrank_top, Module.finrank_eq_card_basis (b i)]
+  have deficit : (∑ i, ((Fintype.card (ι i) : ℝ) - rkK (N i))) ≤ 0 * ∑ i, (Fintype.card (ι i) : ℝ) := by
+    simp [rank_eq]
+  have bound := thmF_place hLA b' b B v Y Y' Ball c e η 0 N hy hy' hc hpos block hF2 he0 he1 hη hF1 deficit
+  simpa only [mul_zero, add_zero] using bound
+
+end RHHeight.P2

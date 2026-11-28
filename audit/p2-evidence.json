@@ -1,0 +1,408 @@
+{
+  "pin": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "mode": "registered source spans and local replay",
+  "terminal_replayed": false,
+  "original_environment": "BLOCKED_ORIGINAL_ENV",
+  "new_source_span_count": 33,
+  "source_declaration_bound": 100,
+  "scope_note": "33 registered spans cover fewer than 100 distinct new declarations even counting definitions in overlapping ranges, supplementary reads and review. No recursive traversal.",
+  "lock_sha256": "fee57ee9ed399d0a638ca955e5ad40a37a36eeb9b6dfd9f5964114fa7bbe4774",
+  "packages": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "editions": [
+    {
+      "id": "N17",
+      "status": "BLOCKED_SOURCE",
+      "pages": 17,
+      "sha256_expected": "ddb41b45cc430cd7ee586935c555f6cba8de930c128d5db3716ffdb0de99ebaa"
+    },
+    {
+      "id": "N18",
+      "status": "VERIFIED",
+      "pages": 18,
+      "sha256": "28b79f1cb531d375ad5164b96bdc66d6b23abf046ae29f49e962b1560cba7763",
+      "printed_date": "2026-11-25"
+    },
+    {
+      "id": "N20",
+      "status": "VERIFIED_DISTINCT_INPUT",
+      "pages": 17,
+      "sha256": "d1f4378c90d98c7a0504364f83392dce3264b0672255c19b03fd15fd2607ba6d",
+      "printed_date": "2026-11-20"
+    }
+  ],
+  "spans": [
+    {
+      "id": "P01",
+      "file": "src/Formalism/CorankShare/StatementFR.lean",
+      "lines": [
+        9,
+        22
+      ],
+      "blob": "bbf952cfa32adb68933c8ab356ae87b6d7323976",
+      "sha256": "130b46f7f6a4534895fdbd780e6d4d8ef931e75579ee2b62fa4274883a35de99",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/CorankShare/StatementFR.lean#L9-L22"
+    },
+    {
+      "id": "P02",
+      "file": "src/Formalism/HarderNarasimhan/StatementPl.lean",
+      "lines": [
+        13,
+        27
+      ],
+      "blob": "0ef994d7e7998e4b46dfce96b8ccd24bebe4bda8",
+      "sha256": "b847c80fa16f9d188a3a98daaf3fc833c65af0195c2f2f22051cf82ce852dbe9",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HarderNarasimhan/StatementPl.lean#L13-L27"
+    },
+    {
+      "id": "P03",
+      "file": "src/Formalism/HarderNarasimhan/StatementPl.lean",
+      "lines": [
+        55,
+        62
+      ],
+      "blob": "0ef994d7e7998e4b46dfce96b8ccd24bebe4bda8",
+      "sha256": "db9ddfa3c2f6e9502819780c1b03cbce99f17893441df436c53ef31590dbe10a",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HarderNarasimhan/StatementPl.lean#L55-L62"
+    },
+    {
+      "id": "P04",
+      "file": "src/Formalism/HarderNarasimhan/StatementFrameF.lean",
+      "lines": [
+        11,
+        24
+      ],
+      "blob": "3f17f6e4ae975f00dbeafdc3fb9e8b66f8c60c1d",
+      "sha256": "d54b9bf29f22aca12a29d98fb4f3e170604249323742eef12bbd24bab64e2f8f",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/HarderNarasimhan/StatementFrameF.lean#L11-L24"
+    },
+    {
+      "id": "P05",
+      "file": "src/Formalism/SizeWindowBrackets/FrameTraceRatioFinEquiv.lean",
+      "lines": [
+        59,
+        77
+      ],
+      "blob": "c4e727f636c40a5b922efc2458465a587c884d8d",
+      "sha256": "3c0f44666b1fcdb8681098862b8a39f7f2901b450d936590525b50f50c3f85e3",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SizeWindowBrackets/FrameTraceRatioFinEquiv.lean#L59-L77"
+    },
+    {
+      "id": "P06",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        658,
+        693
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "b21a2a45b17c84abc3f076153c5aec27e09bfb534c6d290110c7b53d1d32c92b",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L658-L693"
+    },
+    {
+      "id": "P07",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        695,
+        723
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "9fd056e0fb4d507a601c0d8d2172d032c1edc7f66a882bd1ef51cf73998c6aa1",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L695-L723"
+    },
+    {
+      "id": "P08",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        750,
+        782
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "ebacf6e9d6bbd67b069db7bd81c66796ebe15487d852d349a1d801c401119469",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L750-L782"
+    },
+    {
+      "id": "P09",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        821,
+        852
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "ff96493b1965438263058e39e650cde7822c468c2b2957286d8f6e9f0ad451fa",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L821-L852"
+    },
+    {
+      "id": "P10",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        862,
+        892
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "085a33972508c238070cd4fd367842e6213dd49372bd68363fe4d0b5aaa5a312",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L862-L892"
+    },
+    {
+      "id": "P11",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        988,
+        991
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "78b3ff7f6873768eeed23d6fdab37b53c0c2889ffe9286faf04fbb45e29a103c",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L988-L991"
+    },
+    {
+      "id": "P12",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        1283,
+        1314
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "f1eda16c3897778bb8fb82221d80368f6b1b988ec5b1ed09b902478da84e3bbc",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L1283-L1314"
+    },
+    {
+      "id": "P13",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        1348,
+        1390
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "8038318b2b3841024786b2a0dc9240ce4018ca0133e4176df1c956f4ec950d44",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L1348-L1390"
+    },
+    {
+      "id": "P14",
+      "file": "src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean",
+      "lines": [
+        1402,
+        1422
+      ],
+      "blob": "cbccb968fd96afe14797b8890f4e5dc63bd11d26",
+      "sha256": "ff9956057c5018a7b528d153db7b3a07b1516c0c77535ac91e24ec9274b3c18c",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/SharpRestriction/GlobalSchurBounds/TopDensityNGeSixteen.lean#L1402-L1422"
+    },
+    {
+      "id": "P15",
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        135,
+        153
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "sha256": "749e35bd3da21ac59fe57cd05086c57bb276eab6565d6180723df6d155b1b9d1",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L135-L153"
+    },
+    {
+      "id": "P16",
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        327,
+        339
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "sha256": "579af3eaf36a115b98bfbdbce6d9483a04f5cde115e7d6ecc0eb6ac6e31c14e6",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L327-L339"
+    },
+    {
+      "id": "P17",
+      "file": "src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean",
+      "lines": [
+        656,
+        695
+      ],
+      "blob": "7feeab6e0483aeb44a7b36e75af04f8e8a792d94",
+      "sha256": "20d818d679e4eb1684c88ac5e6298078f97918602573f49642fcbc8a5ee1c268",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Formalism/LocalToGlobal/Divisibility/RecBridge.lean#L656-L695"
+    },
+    {
+      "id": "P18",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BrestFinalAll.lean",
+      "lines": [
+        45,
+        59
+      ],
+      "blob": "1f2786f6457dd5e437e907043a14dbfb954e4c3e",
+      "sha256": "926c7c08e5dbfbb956374aae3e2cb2c0b23157e98f0fae3f2ef564cc9ee1914a",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BrestFinalAll.lean#L45-L59"
+    },
+    {
+      "id": "P19",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoveringBadLocusOfDescentSteps.lean",
+      "lines": [
+        21,
+        40
+      ],
+      "blob": "56780b6efef506dc067d1ea38b5aa031ac9b7959",
+      "sha256": "e59071b35eb5e4f54878dcf0550c2f4017b8dfe897223dcb68904bc82262746c",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoveringBadLocusOfDescentSteps.lean#L21-L40"
+    },
+    {
+      "id": "P20",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoveringBadLocusOfDescentSteps.lean",
+      "lines": [
+        54,
+        55
+      ],
+      "blob": "56780b6efef506dc067d1ea38b5aa031ac9b7959",
+      "sha256": "c53d4306ecfb9b9d234567d1c587cf80c63eed9ae7806229da63ced9b6e3bf69",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoveringBadLocusOfDescentSteps.lean#L54-L55"
+    },
+    {
+      "id": "P21",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BadComponentsIndefinite.lean",
+      "lines": [
+        24,
+        53
+      ],
+      "blob": "c4c21f4f4a9caaa86d0b49b7f2f4a0901d1d2473",
+      "sha256": "9720a5d8e5bd9852fdaea5304dd5ee708699f3f541b13114eb3d561582c0d7b2",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BadComponentsIndefinite.lean#L24-L53"
+    },
+    {
+      "id": "P22",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BadComponentsIndefinite.lean",
+      "lines": [
+        69,
+        70
+      ],
+      "blob": "c4c21f4f4a9caaa86d0b49b7f2f4a0901d1d2473",
+      "sha256": "1b98dc52f09f463a2ed9ed8023b63983c5594eb3e028a7c7994c02a913e26038",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/BadComponentsIndefinite.lean#L69-L70"
+    },
+    {
+      "id": "P23",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsLiftAtDefiniteBadPlaces.lean",
+      "lines": [
+        21,
+        53
+      ],
+      "blob": "b8e62067fed21981507eb5c9324690cedc71aaa2",
+      "sha256": "c4c20ff7826b7ef63695b865de1c8b8f38c22d3ef90e5f680645627641767c42",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsLiftAtDefiniteBadPlaces.lean#L21-L53"
+    },
+    {
+      "id": "P24",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsLiftAtDefiniteBadPlaces.lean",
+      "lines": [
+        67,
+        68
+      ],
+      "blob": "b8e62067fed21981507eb5c9324690cedc71aaa2",
+      "sha256": "cc203c8d27088e7e01dcfcfed0f612eeb010c3d9b1075efb859b992d38287e25",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ExistsLiftAtDefiniteBadPlaces.lean#L67-L68"
+    },
+    {
+      "id": "P25",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LiftLambdaBound.lean",
+      "lines": [
+        26,
+        60
+      ],
+      "blob": "cb1d92d73f1b063cafa799587c3f8f3e556f6c0a",
+      "sha256": "535b54cb4eefb668a02fa528c3dabd1bb930936243eeb9f84a76aafe784dd14c",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LiftLambdaBound.lean#L26-L60"
+    },
+    {
+      "id": "P26",
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/CovolXOfCovol.lean",
+      "lines": [
+        75,
+        79
+      ],
+      "blob": "4ed4695093989e1f18246a3244b79102db6c548e",
+      "sha256": "17bf746ce5586d392cc323aab2ca38c1581e4fed3fe36c301193a5bdb7185205",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Divisors/CovolXOfCovol.lean#L75-L79"
+    },
+    {
+      "id": "P27",
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Divisors/CovolXOfCovol.lean",
+      "lines": [
+        111,
+        144
+      ],
+      "blob": "4ed4695093989e1f18246a3244b79102db6c548e",
+      "sha256": "b490bd1701eadfe8615c7ae417a021419f23e8dc529018d035d81dfc75bee674",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Divisors/CovolXOfCovol.lean#L111-L144"
+    },
+    {
+      "id": "P28",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RegularEmbeddingsCoverBadEmbeddingLocus.lean",
+      "lines": [
+        38,
+        61
+      ],
+      "blob": "4069b980695d166d7b3e3fb80cae677ae3d17b6c",
+      "sha256": "fc51136bdf1866097e591cad06b69591fdd2011163c756fc3366a35d81c8e5a5",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RegularEmbeddingsCoverBadEmbeddingLocus.lean#L38-L61"
+    },
+    {
+      "id": "P29",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoverTypeLatticeComparison.lean",
+      "lines": [
+        21,
+        25
+      ],
+      "blob": "1c324708a2e931f5bd5e99823759ca32f1b1f9e0",
+      "sha256": "d5fe86f5c16b26b01c978a590ec1f6425646ad5e53f84e0bb8cf39199e88c288",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CoverTypeLatticeComparison.lean#L21-L25"
+    },
+    {
+      "id": "P30",
+      "file": "src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LocalShareCountLeExp.lean",
+      "lines": [
+        31,
+        52
+      ],
+      "blob": "9cac4387cde3fe63ae0cedb841612dc0b18cb2ce",
+      "sha256": "35fbf090de0816991f9c94cf75aef1f9bacc2854bcc981527430da875255902c",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LocalShareCountLeExp.lean#L31-L52"
+    },
+    {
+      "id": "P31",
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BadPartDimLeSumLocalSharesWhittaker.lean",
+      "lines": [
+        12,
+        27
+      ],
+      "blob": "a41d98e1ee50f66f3e19839c712b2ced8b696f25",
+      "sha256": "a153b3755e2d4b7b53ea648366e9abe26ef45190c2d6ea53cf747d56898148ea",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/BadPartDimLeSumLocalSharesWhittaker.lean#L12-L27"
+    },
+    {
+      "id": "P32",
+      "file": "src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CovolumeFromGramAndBounds.lean",
+      "lines": [
+        39,
+        63
+      ],
+      "blob": "bdb5d891bb3f738cb8cb8c61218ce2e2863630a4",
+      "sha256": "7ba341a61d2e2f88c732ed618e10f009279f69b6c471dd3b6f461416950c1254",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CovolumeFromGramAndBounds.lean#L39-L63"
+    },
+    {
+      "id": "P33",
+      "file": "src/Development/AbelianVarietyTheory/Definitions/Foundations/ExistsFlatSecRankZero.lean",
+      "lines": [
+        751,
+        754
+      ],
+      "blob": "3be747fa71bcc7ba95c3e8df354c63d749bb9579",
+      "sha256": "153bf7bc6059058bff6d3c1c9d8be48aca364573cd898bb14d75e11e9e57b4c9",
+      "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AbelianVarietyTheory/Definitions/Foundations/ExistsFlatSecRankZero.lean#L751-L754"
+    }
+  ]
+}
