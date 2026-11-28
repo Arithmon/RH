@@ -1,0 +1,30 @@
+[
+  {
+    "id": "P2-R1",
+    "question": "Does the full-source-lattice specialization of thmF_place give the P1 rank estimate with the exact original types and parameters?"
+  },
+  {
+    "id": "P2-R2",
+    "question": "Does this imply existence of a nonzero D.div.Bk u at each admissible sufficiently large indexed row?"
+  },
+  {
+    "id": "P2-I1",
+    "question": "Can the rank argument be stated with no height premise, including in dependent parameter types?"
+  },
+  {
+    "id": "P2-I2",
+    "question": "Can its actual selected-family premises be supplied without using the disputed height inequalities, within the inspected proof slice?"
+  },
+  {
+    "id": "P2-U1",
+    "question": "How is BadAt p j produced at the same selected base realization and summand?"
+  },
+  {
+    "id": "P2-A1",
+    "question": "Can the three WordFacts conjuncts be represented by an equivalent fixed-height interface, with an original-type adapter?"
+  },
+  {
+    "id": "P2-S1",
+    "question": "What do these findings establish or fail to establish about Nielsen’s claims, including N10 and N11?"
+  }
+]

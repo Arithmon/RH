@@ -1,0 +1,11 @@
+{
+  "baseline": "7112da3c0365264c77070d6d70e68050dfbd9088",
+  "source": "40e56bab026552e089d7afcfeff08d2defb9c005",
+  "rows": [
+    {"id":"F01","status":"PARTIAL","level":"E1","anchors":["R05","R08","R10","R12","R14","R15"],"finding":"Same indexed package and transported word for the definite-side estimate.","remaining":"Trace the period and kernel-factor inequalities at this word, beyond the point-evaluation identity."},
+    {"id":"F03","status":"PARTIAL","level":"E1 with a mathematical specialization and generic E3 controls","anchors":["B01","B03","B06","B08","B09","B10","B12","B15","B16","B18","B23","B24"],"finding":"At each sufficiently large indexed row under joint frame hypotheses, the full-lattice image rank exceeds one fifth of ambient dimension. Some word has a nonzero evaluation.","remaining":"Elaborate the full-lattice application on the actual D7 data. The word, the number of nonzero words and a prescribed filtered branch remain unidentified."},
+    {"id":"F02","status":"PARTIAL","level":"E1 with isolated E2/E3 declarations","anchors":["U03","U04","U05","U11","U13","U15","U17","U18","U19","U21","T05","T06"],"finding":"Base covolume and the arithmetic error envelope have separate suppliers. The threshold absorption proof is locally checked.","remaining":"Check the bad-lattice rank estimate BadAt p j for the same point and summand through liftBadSet_of_deep_size_flatDeg_share."},
+    {"id":"F04","status":"PARTIAL","level":"E3 conditional controls, E1 source correspondence","anchors":["H01","R15"],"finding":"Fixed installed height and existentially chosen height admit distinct scalar interfaces.","remaining":"Construct the dependent WordFacts adapter and justify a reverse inequality on the same metrics for any claimed height equality."},
+    {"id":"F05","status":"PARTIAL","level":"local E2/E3 only","anchors":["T01","T02","T03","T04","T05","T06"],"finding":"Five original declarations and five controls have isolated local type/value inventories.","remaining":"Provide original RH compiled objects with verified provenance or a trusted bounded proof-term export for the selected family and frame application."}
+  ]
+}

@@ -1,0 +1,11 @@
+# Independent model-context review
+
+A fresh model context received the frozen P2 protocol, the original pin and the P1 records. It independently recomputed all 68 P1 blob and span identities, read the declared rank hypotheses and selected anchors, and challenged the source argument and candidate controls. This is an independent model-context review of those parts. The primary auditor ran the Lean checks. Human mathematical review remains pending.
+
+- The review confirmed the dual target, the coefficient 4ε, the direction of the Ball identification, the strict margin and the full/filtered distinction. The actual window fibers provide the occupied indices. These statements concern the conditional rank deduction.
+- It located hht being inserted in LatGeom and the separate MatReal witness at that call. It flagged the bundled LinkDIV threshold, Bessel projection, family choice and equality transports as reasons to keep I2 unresolved. It distinguished the choice of the class/selection from the subsequent choice of Fm.
+- It confirmed that both BadAt cases retain the same p and j, with both rank identities in the nonlast case and the sum of two local shares. The relative factor 3 is a weakening. The composition adds a separate threshold for deep-cover existence.
+- It caught an invalid synthetic correspondence in the first missing-lattice control. A zero map always satisfies this lattice inclusion. The corrected control uses a provably nonzero identity map and a genuine submodule image outside the zero target. The patched control passed in the measured replay.
+- It verified that the guarded comparison concerns Bk, whereas the zero map discussed in the paper is iMj. The upper estimate has no such guard.
+
+The final read sampled 10 newly inspected original declaration bodies in addition to the P1 anchors. The reviewer checked the stored 17-target receipt and source/correspondence scope. The final note distinguishes the infinite-place representative from embLL up to conjugation, states the threshold maxima and includes the fixed-height equivalence and its existential counterpart. The proposed original-type WordFacts implementation resides in the report and remains unexecuted.

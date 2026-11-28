@@ -1,4 +1,5 @@
 *.pdf
+!/reports/P2-technical-note.pdf
 *.olean
 *.ilean
 .lake/

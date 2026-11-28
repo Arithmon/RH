@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the technical note for its analysis and this repository for its reproducibility artifacts."
+title: "Beyond Definitional Equality in the Alpöge–Claude Height Comparison"
+type: software
+authors:
+  - name: Arithmon
+repository-code: "https://github.com/Arithmon/RH"
+url: "https://github.com/Arithmon/RH"
+version: "0.1.0"
+license: MIT
+abstract: >-
+  Reproducibility artifacts for a conditional source-level analysis of the
+  height comparison in the original Alpöge–Claude Lean submission.
+keywords:
+  - Lean
+  - Riemann hypothesis
+  - proof audit
+  - height comparison
+preferred-citation:
+  type: report
+  title: "Beyond Definitional Equality in the Alpöge–Claude Height Comparison"
+  authors:
+    - name: Arithmon
+  institution:
+    name: Arithmon
+  year: 2026
+  version: "0.1.0"
+  license: CC-BY-4.0
+  url: "https://github.com/Arithmon/RH"
